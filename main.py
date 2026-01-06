@@ -116,15 +116,13 @@ def api_search(
 ):
     """
     Endpoint principal de búsqueda contra EasyBroker.
-    De momento:
-      - NO usa aún state/city/neighborhood/ln a nivel EasyBroker (solo a nivel UX).
-      - Levanta todos los filtros compatibles con tu cliente search_properties().
+    Maneja errores de EasyBroker y formatos inesperados sin hacer 500.
     """
 
-    # Normalizamos datetimes a str ISO para enviarlos al cliente de EasyBroker
     updated_after_str = updated_after.isoformat() if updated_after else None
     updated_before_str = updated_before.isoformat() if updated_before else None
 
+    # 1) Llamar a EasyBroker
     try:
         eb_data = search_properties(
             operation=operation,
@@ -145,21 +143,43 @@ def api_search(
             limit=limit,
         )
     except Exception as e:
-        # Si EasyBroker truena, devolvemos 502 en lugar de 500
+        # Cualquier error directo de EasyBroker → 502 (Bad Gateway)
         raise HTTPException(
             status_code=502,
             detail=f"Error consultando EasyBroker: {e}",
         )
 
-    pagination = eb_data.get("pagination", {}) or {}
-    content = eb_data.get("content", []) or []
+    # 2) Validar formato de respuesta
+    if not isinstance(eb_data, dict):
+        # No rompemos con 500, devolvemos error controlado
+        raise HTTPException(
+            status_code=502,
+            detail=f"Respuesta inesperada de EasyBroker (tipo {type(eb_data).__name__})",
+        )
 
+    pagination = eb_data.get("pagination") or {}
+    content = eb_data.get("content") or []
+
+    if not isinstance(pagination, dict):
+        pagination = {}
+    if not isinstance(content, list):
+        content = []
+
+    # 3) Mapear propiedades a SearchItem
     items: List[SearchItem] = []
     for p in content:
-        loc = p.get("location", {}) or {}
-        title_image = p.get("title_image", {}) or {}
+        if not isinstance(p, dict):
+            # Si por alguna razón viene algo raro, lo ignoramos
+            continue
 
-        # Mapear cada propiedad de EasyBroker → SearchItem
+        loc = p.get("location") or {}
+        if not isinstance(loc, dict):
+            loc = {}
+
+        title_image = p.get("title_image") or {}
+        if not isinstance(title_image, dict):
+            title_image = {}
+
         item = SearchItem(
             id=f"eb_{p.get('public_id')}",
             source="easybroker",
@@ -175,7 +195,7 @@ def api_search(
             city_slug=None,
             neighborhood=loc.get("neighborhood"),
             neighborhood_slug=None,
-            ln=None,  # El ln es propio de Hauss; aquí aún no lo resolvemos
+            ln=None,
             bedrooms=p.get("bedrooms"),
             bathrooms=p.get("bathrooms"),
             parking_spaces=p.get("parking_spaces"),
@@ -185,6 +205,7 @@ def api_search(
         )
         items.append(item)
 
+    # 4) Meta de paginación segura
     meta = SearchMeta(
         total=pagination.get("total", len(items)),
         page=pagination.get("page", page),
@@ -193,7 +214,6 @@ def api_search(
     )
 
     return SearchResponse(ok=True, meta=meta, items=items)
-
 
 # -------------------------------------------------------------------
 # 3) PROPERTY DETAIL
