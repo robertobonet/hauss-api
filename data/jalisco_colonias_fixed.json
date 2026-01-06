@@ -1,0 +1,3398 @@
+[
+  {
+    "displayLabel": "Baja California",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26073"
+  },
+  {
+    "displayLabel": "Balcones Del Salto",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26074"
+  },
+  {
+    "displayLabel": "Cima Serena",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "93812"
+  },
+  {
+    "displayLabel": "Club de Golf Atlas",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26076"
+  },
+  {
+    "displayLabel": "Colinas Del Sol",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26077"
+  },
+  {
+    "displayLabel": "El Pedregal",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26082"
+  },
+  {
+    "displayLabel": "El Quince Centro",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26083"
+  },
+  {
+    "displayLabel": "El Salto Centro",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26085"
+  },
+  {
+    "displayLabel": "El Verde",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26088"
+  },
+  {
+    "displayLabel": "Galaxia Bonito Jalisco",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26092"
+  },
+  {
+    "displayLabel": "Hacienda Vieja del Castillo",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "93729"
+  },
+  {
+    "displayLabel": "Jardines del Castillo",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26095"
+  },
+  {
+    "displayLabel": "Jesús Maria",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26096"
+  },
+  {
+    "displayLabel": "La Azucena",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26098"
+  },
+  {
+    "displayLabel": "La Huizachera",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26103"
+  },
+  {
+    "displayLabel": "La Loma",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26104"
+  },
+  {
+    "displayLabel": "La Piedrera",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26107"
+  },
+  {
+    "displayLabel": "La Purísima",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26108"
+  },
+  {
+    "displayLabel": "Las Pintas",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "87497"
+  },
+  {
+    "displayLabel": "Las Pintitas Centro",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26109"
+  },
+  {
+    "displayLabel": "Lomas del Aeropuerto",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26115"
+  },
+  {
+    "displayLabel": "Los Laureles",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26117"
+  },
+  {
+    "displayLabel": "Mesa de los Laureles",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26119"
+  },
+  {
+    "displayLabel": "Minerales",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26120"
+  },
+  {
+    "displayLabel": "Parques del Castillo",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26125"
+  },
+  {
+    "displayLabel": "Potrero Nuevo",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26126"
+  },
+  {
+    "displayLabel": "San Jose El Verde Centro",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26129"
+  },
+  {
+    "displayLabel": "San José del Castillo",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "86434"
+  },
+  {
+    "displayLabel": "San José del Quince",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "87662"
+  },
+  {
+    "displayLabel": "Álvarez del Castillo",
+    "stateSlug": "jalisco",
+    "citySlug": "el-salto",
+    "ln": "26132"
+  },
+  {
+    "displayLabel": "Alcalde Barranquitas",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24367"
+  },
+  {
+    "displayLabel": "Antigua Penal de Oblatos",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24375"
+  },
+  {
+    "displayLabel": "Atlas",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24383"
+  },
+  {
+    "displayLabel": "Ayuntamiento",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24385"
+  },
+  {
+    "displayLabel": "Belisario Domínguez",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24396"
+  },
+  {
+    "displayLabel": "Bosques Del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24404"
+  },
+  {
+    "displayLabel": "Bosques de La Victoria",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24406"
+  },
+  {
+    "displayLabel": "Campo de Polo Chapalita",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24407"
+  },
+  {
+    "displayLabel": "Chapalita",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24411"
+  },
+  {
+    "displayLabel": "Chapultepec Country",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24412"
+  },
+  {
+    "displayLabel": "Circunvalación Américas",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24413"
+  },
+  {
+    "displayLabel": "Circunvalación Belisario",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24414"
+  },
+  {
+    "displayLabel": "Circunvalación Guevara",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24415"
+  },
+  {
+    "displayLabel": "Circunvalación Oblatos",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24417"
+  },
+  {
+    "displayLabel": "Circunvalación Vallarta",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24419"
+  },
+  {
+    "displayLabel": "Colinas de Huentitán",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24421"
+  },
+  {
+    "displayLabel": "Colinas de San Javier",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24423"
+  },
+  {
+    "displayLabel": "Colomos Providencia",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24425"
+  },
+  {
+    "displayLabel": "Colón",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24430"
+  },
+  {
+    "displayLabel": "Colón Industrial",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24429"
+  },
+  {
+    "displayLabel": "Construcción",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24379"
+  },
+  {
+    "displayLabel": "Construcción",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24359"
+  },
+  {
+    "displayLabel": "Construcción",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24360"
+  },
+  {
+    "displayLabel": "Construcción",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24369"
+  },
+  {
+    "displayLabel": "Country Club",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24431"
+  },
+  {
+    "displayLabel": "Cuauhtémoc Popular",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24433"
+  },
+  {
+    "displayLabel": "Del Fresno 1a. Sección",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24435"
+  },
+  {
+    "displayLabel": "El Dean",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24448"
+  },
+  {
+    "displayLabel": "El Manantial",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24450"
+  },
+  {
+    "displayLabel": "El Mirador Álamo",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24451"
+  },
+  {
+    "displayLabel": "El Retiro",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24456"
+  },
+  {
+    "displayLabel": "El Rocio",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24457"
+  },
+  {
+    "displayLabel": "El Rosario",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24458"
+  },
+  {
+    "displayLabel": "Electricistas",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24462"
+  },
+  {
+    "displayLabel": "FOVISSSTE Independencia",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24469"
+  },
+  {
+    "displayLabel": "Ferrocarril",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24471"
+  },
+  {
+    "displayLabel": "Fray Antonio Alcalde",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24475"
+  },
+  {
+    "displayLabel": "Guadalajara Centro",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24478"
+  },
+  {
+    "displayLabel": "Hernández Romo",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "88885"
+  },
+  {
+    "displayLabel": "Huentitán El Alto",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24488"
+  },
+  {
+    "displayLabel": "Huentitán El Bajo",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24489"
+  },
+  {
+    "displayLabel": "Independencia",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24497"
+  },
+  {
+    "displayLabel": "Insurgentes 1a Secc",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24499"
+  },
+  {
+    "displayLabel": "Italia Providencia",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24503"
+  },
+  {
+    "displayLabel": "Jardines Alcalde",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24505"
+  },
+  {
+    "displayLabel": "Jardines El Sauz",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24508"
+  },
+  {
+    "displayLabel": "Jardines de Atemajac",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24509"
+  },
+  {
+    "displayLabel": "Jardines de Guadalupe",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24510"
+  },
+  {
+    "displayLabel": "Jardines de La Cruz 1a. Sección",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24512"
+  },
+  {
+    "displayLabel": "Jardines de La Paz",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24515"
+  },
+  {
+    "displayLabel": "Jardines de San José",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24518"
+  },
+  {
+    "displayLabel": "Jardines de los Arcos",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24520"
+  },
+  {
+    "displayLabel": "Jardines de los Historiadores",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24522"
+  },
+  {
+    "displayLabel": "Jardines del Bosque Centro",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24524"
+  },
+  {
+    "displayLabel": "Jardines del Bosque Norte",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24525"
+  },
+  {
+    "displayLabel": "Jardines del Country",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24527"
+  },
+  {
+    "displayLabel": "La Aurora",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24537"
+  },
+  {
+    "displayLabel": "La Campesina",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24538"
+  },
+  {
+    "displayLabel": "La Federacha",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24541"
+  },
+  {
+    "displayLabel": "La Guadalupana",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "94383"
+  },
+  {
+    "displayLabel": "La Nogalera",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24547"
+  },
+  {
+    "displayLabel": "La Paz",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24549"
+  },
+  {
+    "displayLabel": "La Perla",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24550"
+  },
+  {
+    "displayLabel": "Ladrón de Guevara",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24551"
+  },
+  {
+    "displayLabel": "Lafayette",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24552"
+  },
+  {
+    "displayLabel": "Las Conchas",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24556"
+  },
+  {
+    "displayLabel": "Las Juntas",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24557"
+  },
+  {
+    "displayLabel": "Las Torres",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24560"
+  },
+  {
+    "displayLabel": "Local en centro comercial",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24371"
+  },
+  {
+    "displayLabel": "Local en centro comercial",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24378"
+  },
+  {
+    "displayLabel": "Lomas Del Country",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24563"
+  },
+  {
+    "displayLabel": "Lomas de Guevara",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24569"
+  },
+  {
+    "displayLabel": "Lomas de Independencia",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24570"
+  },
+  {
+    "displayLabel": "Lomas de Providencia",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24574"
+  },
+  {
+    "displayLabel": "Lomas del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24583"
+  },
+  {
+    "displayLabel": "Medrano",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24598"
+  },
+  {
+    "displayLabel": "Mercado de Abastos",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "87403"
+  },
+  {
+    "displayLabel": "Mexicaltzingo",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24599"
+  },
+  {
+    "displayLabel": "Mezquitan",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24601"
+  },
+  {
+    "displayLabel": "Mezquitan Country",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24600"
+  },
+  {
+    "displayLabel": "Moderna",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24606"
+  },
+  {
+    "displayLabel": "Monraz",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24607"
+  },
+  {
+    "displayLabel": "Monumental",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24608"
+  },
+  {
+    "displayLabel": "Nueva España",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24611"
+  },
+  {
+    "displayLabel": "Oblatos",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24614"
+  },
+  {
+    "displayLabel": "Obrera",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24616"
+  },
+  {
+    "displayLabel": "Panorámica Huentitán",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24621"
+  },
+  {
+    "displayLabel": "Parques de San Pedro",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24625"
+  },
+  {
+    "displayLabel": "Prados de Providencia",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24640"
+  },
+  {
+    "displayLabel": "Progreso",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24641"
+  },
+  {
+    "displayLabel": "Providencia",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "87806"
+  },
+  {
+    "displayLabel": "Providencia 1a Secc",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24642"
+  },
+  {
+    "displayLabel": "Providencia 2a Secc",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24643"
+  },
+  {
+    "displayLabel": "Providencia 3a Secc",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24644"
+  },
+  {
+    "displayLabel": "Providencia 4a Secc",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24645"
+  },
+  {
+    "displayLabel": "Quinta Velarde",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24648"
+  },
+  {
+    "displayLabel": "Rancho Nuevo 1ra. Sección",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24653"
+  },
+  {
+    "displayLabel": "Reforma",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24658"
+  },
+  {
+    "displayLabel": "Residencial Juan Manuel",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24662"
+  },
+  {
+    "displayLabel": "Residencial Victoria",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "86460"
+  },
+  {
+    "displayLabel": "Rinconada Santa Rita",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24673"
+  },
+  {
+    "displayLabel": "Rincón Del Bosque",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24678"
+  },
+  {
+    "displayLabel": "Rincón de Agua Azul",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24679"
+  },
+  {
+    "displayLabel": "Río Verde Oblatos",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24682"
+  },
+  {
+    "displayLabel": "San Andrés",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24688"
+  },
+  {
+    "displayLabel": "San Bernardo",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24690"
+  },
+  {
+    "displayLabel": "San Carlos",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24691"
+  },
+  {
+    "displayLabel": "San Juan Bosco",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24698"
+  },
+  {
+    "displayLabel": "San Juan de Dios",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24699"
+  },
+  {
+    "displayLabel": "San Miguel de Mezquitan",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24707"
+  },
+  {
+    "displayLabel": "San Rafael",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24709"
+  },
+  {
+    "displayLabel": "Santa Eduwiges",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24715"
+  },
+  {
+    "displayLabel": "Santa Elena Alcalde Oriente",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24716"
+  },
+  {
+    "displayLabel": "Santa Rosa",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24724"
+  },
+  {
+    "displayLabel": "Santa Teresita",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24725"
+  },
+  {
+    "displayLabel": "Santos Degollado",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24726"
+  },
+  {
+    "displayLabel": "Sutaj",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24728"
+  },
+  {
+    "displayLabel": "Terranova",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24734"
+  },
+  {
+    "displayLabel": "Terrazas Monraz",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24735"
+  },
+  {
+    "displayLabel": "Tetlán",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24739"
+  },
+  {
+    "displayLabel": "Tetlán Rio Verde",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24738"
+  },
+  {
+    "displayLabel": "Tipo de propiedad",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24361"
+  },
+  {
+    "displayLabel": "Tipo de propiedad",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24364"
+  },
+  {
+    "displayLabel": "Tipo de propiedad",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24366"
+  },
+  {
+    "displayLabel": "Tipo de propiedad",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24368"
+  },
+  {
+    "displayLabel": "Tipo de propiedad",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24374"
+  },
+  {
+    "displayLabel": "Tipo de propiedad",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24380"
+  },
+  {
+    "displayLabel": "Unidad Río Verde",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24742"
+  },
+  {
+    "displayLabel": "Vallarta Norte",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24748"
+  },
+  {
+    "displayLabel": "Vallarta Poniente",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24749"
+  },
+  {
+    "displayLabel": "Vallarta San Jorge",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24750"
+  },
+  {
+    "displayLabel": "Vallarta San Lucas",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24751"
+  },
+  {
+    "displayLabel": "Valle Del Álamo",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24753"
+  },
+  {
+    "displayLabel": "Verde Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24755"
+  },
+  {
+    "displayLabel": "Villa Hermosa",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24758"
+  },
+  {
+    "displayLabel": "Villas Del Country",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24764"
+  },
+  {
+    "displayLabel": "Villaseñor",
+    "stateSlug": "jalisco",
+    "citySlug": "guadalajara",
+    "ln": "24775"
+  },
+  {
+    "displayLabel": "Acueducto San Agustín",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25887"
+  },
+  {
+    "displayLabel": "Altea",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "93378"
+  },
+  {
+    "displayLabel": "Arbolada Bosques de Santa Anita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "92863"
+  },
+  {
+    "displayLabel": "Arboleda Bosques de Santa Anita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25891"
+  },
+  {
+    "displayLabel": "Arvento",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25894"
+  },
+  {
+    "displayLabel": "Balcones de La Calera",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25895"
+  },
+  {
+    "displayLabel": "Balcones de Santa Anita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25896"
+  },
+  {
+    "displayLabel": "Banus",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25897"
+  },
+  {
+    "displayLabel": "Bonanza Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25898"
+  },
+  {
+    "displayLabel": "Bosque Real",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25899"
+  },
+  {
+    "displayLabel": "Bosques Santa Anita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25901"
+  },
+  {
+    "displayLabel": "Buenavista",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "86402"
+  },
+  {
+    "displayLabel": "Cajititlán",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25903"
+  },
+  {
+    "displayLabel": "Campo Sur",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25905"
+  },
+  {
+    "displayLabel": "Casa en condominio",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "91770"
+  },
+  {
+    "displayLabel": "Casa en condominio",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25890"
+  },
+  {
+    "displayLabel": "Chulavista",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25908"
+  },
+  {
+    "displayLabel": "Cima Del Sol",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25909"
+  },
+  {
+    "displayLabel": "Club de Golf Santa Anita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25910"
+  },
+  {
+    "displayLabel": "Colinas de Santa Anita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25914"
+  },
+  {
+    "displayLabel": "Colinas del Roble",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25916"
+  },
+  {
+    "displayLabel": "Cortijo de San Agustin",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25917"
+  },
+  {
+    "displayLabel": "Coto Nueva Galicia",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25918"
+  },
+  {
+    "displayLabel": "Cuatro Camichines de La Tijera",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25920"
+  },
+  {
+    "displayLabel": "Del Pilar Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25923"
+  },
+  {
+    "displayLabel": "El Alcázar (Casa Fuerte)",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25924"
+  },
+  {
+    "displayLabel": "El Cielo Country Club",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "88881"
+  },
+  {
+    "displayLabel": "El Edén",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "93989"
+  },
+  {
+    "displayLabel": "El Esquivel",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25927"
+  },
+  {
+    "displayLabel": "El Manantial",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25928"
+  },
+  {
+    "displayLabel": "El Ojo de Agua",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25929"
+  },
+  {
+    "displayLabel": "El Palomar",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25936"
+  },
+  {
+    "displayLabel": "El Palomar Secc Balcones",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25931"
+  },
+  {
+    "displayLabel": "El Palomar Secc Bosques",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25932"
+  },
+  {
+    "displayLabel": "El Palomar Secc Cañadas",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25933"
+  },
+  {
+    "displayLabel": "El Palomar Secc Jockey Club",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25934"
+  },
+  {
+    "displayLabel": "El Palomar Secc Panorámica",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25935"
+  },
+  {
+    "displayLabel": "El Paraíso",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25937"
+  },
+  {
+    "displayLabel": "El Zapote Del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "86086"
+  },
+  {
+    "displayLabel": "Fraccionamiento el Origen",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "87377"
+  },
+  {
+    "displayLabel": "Hacienda Mirage",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "88360"
+  },
+  {
+    "displayLabel": "Hacienda Real",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25941"
+  },
+  {
+    "displayLabel": "Hacienda San Agustin",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25942"
+  },
+  {
+    "displayLabel": "Hacienda Santa Fe",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25943"
+  },
+  {
+    "displayLabel": "Hacienda los Eucaliptos",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25944"
+  },
+  {
+    "displayLabel": "Jardines de La Alameda",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25949"
+  },
+  {
+    "displayLabel": "Jardines de La Calera",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25950"
+  },
+  {
+    "displayLabel": "Jardines de Santa Anita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "92133"
+  },
+  {
+    "displayLabel": "Jardines de Tlajomulco",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25952"
+  },
+  {
+    "displayLabel": "Jardines del Capulín",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25954"
+  },
+  {
+    "displayLabel": "La Calera",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "86917"
+  },
+  {
+    "displayLabel": "La Concha",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25957"
+  },
+  {
+    "displayLabel": "La Noria de Los Reyes",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25961"
+  },
+  {
+    "displayLabel": "La Providencia",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25962"
+  },
+  {
+    "displayLabel": "La Rioja",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "85312"
+  },
+  {
+    "displayLabel": "La Tijera",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25965"
+  },
+  {
+    "displayLabel": "La Unión del Cuatro",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "94021"
+  },
+  {
+    "displayLabel": "Lago Nogal",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25967"
+  },
+  {
+    "displayLabel": "Las Flores",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25971"
+  },
+  {
+    "displayLabel": "Las Grullas",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "93850"
+  },
+  {
+    "displayLabel": "Las Varitas",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "92111"
+  },
+  {
+    "displayLabel": "Las Víboras (Fraccionamiento Valle de las Flores)",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25976"
+  },
+  {
+    "displayLabel": "Lomas Del Sur",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25977"
+  },
+  {
+    "displayLabel": "Lomas de San Agustin",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25980"
+  },
+  {
+    "displayLabel": "Lomas de Santa Anita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25982"
+  },
+  {
+    "displayLabel": "Lomas de Tejeda",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25985"
+  },
+  {
+    "displayLabel": "Los Cantaros",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25988"
+  },
+  {
+    "displayLabel": "Los Gavilanes",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "86461"
+  },
+  {
+    "displayLabel": "Los Gavilanes Poniente",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25992"
+  },
+  {
+    "displayLabel": "Los Mezquites",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25994"
+  },
+  {
+    "displayLabel": "Los Sauces",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25997"
+  },
+  {
+    "displayLabel": "Los Silos",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "92463"
+  },
+  {
+    "displayLabel": "Nueva Galicia Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26004"
+  },
+  {
+    "displayLabel": "Paseos del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26010"
+  },
+  {
+    "displayLabel": "Pedregal de San Miguel",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26012"
+  },
+  {
+    "displayLabel": "Pontevedra",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "94068"
+  },
+  {
+    "displayLabel": "Punto Sur",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "92020"
+  },
+  {
+    "displayLabel": "Rancho Grande",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26018"
+  },
+  {
+    "displayLabel": "Real Del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26022"
+  },
+  {
+    "displayLabel": "Real del Sol",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26025"
+  },
+  {
+    "displayLabel": "Residencial Alta California",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "92147"
+  },
+  {
+    "displayLabel": "Residencial Provenza",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "86459"
+  },
+  {
+    "displayLabel": "Residencial Provenza (La Romana)",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "93009"
+  },
+  {
+    "displayLabel": "Rinconada Santa Anita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26029"
+  },
+  {
+    "displayLabel": "Rinconada de Los Nogales I y II",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26030"
+  },
+  {
+    "displayLabel": "San Agustin",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26033"
+  },
+  {
+    "displayLabel": "San Jose Del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26035"
+  },
+  {
+    "displayLabel": "San José del Tajo",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "87594"
+  },
+  {
+    "displayLabel": "San Martin Del Tajo",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26039"
+  },
+  {
+    "displayLabel": "San Miguel Cuyutlan",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26040"
+  },
+  {
+    "displayLabel": "San Sebastián El Grande",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "87481"
+  },
+  {
+    "displayLabel": "Santa Anita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "86464"
+  },
+  {
+    "displayLabel": "Santa Cruz Del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "86916"
+  },
+  {
+    "displayLabel": "Santa Cruz de la Loma (Tepetates)",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26043"
+  },
+  {
+    "displayLabel": "Santa Cruz de las Flores",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "89904"
+  },
+  {
+    "displayLabel": "Sendero las Moras",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26046"
+  },
+  {
+    "displayLabel": "Senderos Del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26047"
+  },
+  {
+    "displayLabel": "Senderos de Monte Verde",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "85520"
+  },
+  {
+    "displayLabel": "Terreno industrial",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "25889"
+  },
+  {
+    "displayLabel": "Tlajomulco Centro",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26049"
+  },
+  {
+    "displayLabel": "Tulipanes",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26051"
+  },
+  {
+    "displayLabel": "Villa California",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26055"
+  },
+  {
+    "displayLabel": "Villas Camino Real de Colima",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26058"
+  },
+  {
+    "displayLabel": "Villas de La Hacienda",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26061"
+  },
+  {
+    "displayLabel": "Vista Sur Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "90978"
+  },
+  {
+    "displayLabel": "Vistas de San Agustin",
+    "stateSlug": "jalisco",
+    "citySlug": "tlajomulco-de-zuniga",
+    "ln": "26069"
+  },
+  {
+    "displayLabel": "Arroyo de Las Flores",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25665"
+  },
+  {
+    "displayLabel": "Balcones de Santa María",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25668"
+  },
+  {
+    "displayLabel": "Brisas de Chapala",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25672"
+  },
+  {
+    "displayLabel": "Buenos Aires",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25673"
+  },
+  {
+    "displayLabel": "Camichines Alborada 1ra. sección",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25674"
+  },
+  {
+    "displayLabel": "Cerro del Cuatro 1ra. Sección",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25683"
+  },
+  {
+    "displayLabel": "Colonial Tlaquepaque",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25686"
+  },
+  {
+    "displayLabel": "Construcción",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25679"
+  },
+  {
+    "displayLabel": "Construcción",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25699"
+  },
+  {
+    "displayLabel": "Construcción",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25704"
+  },
+  {
+    "displayLabel": "El Campesino",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25689"
+  },
+  {
+    "displayLabel": "El Vergel 1ra. Sección",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25705"
+  },
+  {
+    "displayLabel": "El Vergelito",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25707"
+  },
+  {
+    "displayLabel": "El Álamo",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25709"
+  },
+  {
+    "displayLabel": "Emiliano Zapata",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25711"
+  },
+  {
+    "displayLabel": "Francisco I. Madero",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25716"
+  },
+  {
+    "displayLabel": "Geovillas del Real",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25719"
+  },
+  {
+    "displayLabel": "Hacienda de Vidrios",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25727"
+  },
+  {
+    "displayLabel": "INFONAVIT Revolución",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25737"
+  },
+  {
+    "displayLabel": "Indígena San Sebastianito",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25741"
+  },
+  {
+    "displayLabel": "Jardines de La Paz",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25744"
+  },
+  {
+    "displayLabel": "Jardines de Santa María",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25747"
+  },
+  {
+    "displayLabel": "Juan de La Barrera",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25751"
+  },
+  {
+    "displayLabel": "La Bella",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "91639"
+  },
+  {
+    "displayLabel": "La Calerilla",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25755"
+  },
+  {
+    "displayLabel": "La Duraznera",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25760"
+  },
+  {
+    "displayLabel": "La Gigantera",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25761"
+  },
+  {
+    "displayLabel": "La Guadalupana",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25762"
+  },
+  {
+    "displayLabel": "La Ladrillera",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25763"
+  },
+  {
+    "displayLabel": "La Llave",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "88623"
+  },
+  {
+    "displayLabel": "Las Huertas",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25769"
+  },
+  {
+    "displayLabel": "Las Juntas",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25770"
+  },
+  {
+    "displayLabel": "Las Liebres",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25772"
+  },
+  {
+    "displayLabel": "Las Pintas de Abajo",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25773"
+  },
+  {
+    "displayLabel": "Las Pomas",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "93751"
+  },
+  {
+    "displayLabel": "Las Terrazas Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "87509"
+  },
+  {
+    "displayLabel": "Loma Bonita Ejidal",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25776"
+  },
+  {
+    "displayLabel": "Lomas Del 4",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25780"
+  },
+  {
+    "displayLabel": "Lomas Del Álamo",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25782"
+  },
+  {
+    "displayLabel": "Lomas de Curiel",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25783"
+  },
+  {
+    "displayLabel": "Lomas de La Victoria",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25784"
+  },
+  {
+    "displayLabel": "Lomas de San Pedrito",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25786"
+  },
+  {
+    "displayLabel": "Lomas de Santa María",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25787"
+  },
+  {
+    "displayLabel": "Lomas de Tlaquepaque",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25788"
+  },
+  {
+    "displayLabel": "Loreto",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25790"
+  },
+  {
+    "displayLabel": "Los Altos",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25792"
+  },
+  {
+    "displayLabel": "Los Naranjos Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25796"
+  },
+  {
+    "displayLabel": "Los Olivos de Tlaquepaque",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25798"
+  },
+  {
+    "displayLabel": "Los Puestos",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25800"
+  },
+  {
+    "displayLabel": "López Cotilla",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25802"
+  },
+  {
+    "displayLabel": "López Mateos",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25803"
+  },
+  {
+    "displayLabel": "Micaelita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25806"
+  },
+  {
+    "displayLabel": "Mirador del Tesoro",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25808"
+  },
+  {
+    "displayLabel": "Paisajes del Tesoro",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "88844"
+  },
+  {
+    "displayLabel": "Parque Tlaquepaque",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25814"
+  },
+  {
+    "displayLabel": "Parques Santa Cruz Del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25815"
+  },
+  {
+    "displayLabel": "Parques de Santa María",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25817"
+  },
+  {
+    "displayLabel": "Parques del Bosque",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25818"
+  },
+  {
+    "displayLabel": "Parques del Palmar",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "92911"
+  },
+  {
+    "displayLabel": "Paseos Lago",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25819"
+  },
+  {
+    "displayLabel": "Paseos del Prado",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25820"
+  },
+  {
+    "displayLabel": "Pedregal del Bosque",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "90854"
+  },
+  {
+    "displayLabel": "Prados Tlaquepaque",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25826"
+  },
+  {
+    "displayLabel": "Real de Santa Anita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25833"
+  },
+  {
+    "displayLabel": "Residencial El Tapatío",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25835"
+  },
+  {
+    "displayLabel": "Residencial Revolución",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25838"
+  },
+  {
+    "displayLabel": "Revolución",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25842"
+  },
+  {
+    "displayLabel": "San Juan",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25848"
+  },
+  {
+    "displayLabel": "San Martín de las Flores de Abajo",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25849"
+  },
+  {
+    "displayLabel": "San Martín de las Flores de Arriba",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25850"
+  },
+  {
+    "displayLabel": "San Pedro",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "82917"
+  },
+  {
+    "displayLabel": "San Sebastianito",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25852"
+  },
+  {
+    "displayLabel": "Santa Anita",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25854"
+  },
+  {
+    "displayLabel": "Santa Anita Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25853"
+  },
+  {
+    "displayLabel": "Santa Cruz Del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "87965"
+  },
+  {
+    "displayLabel": "Santa María Tequepexpan",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25855"
+  },
+  {
+    "displayLabel": "Tateposco",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25860"
+  },
+  {
+    "displayLabel": "Terralta",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25861"
+  },
+  {
+    "displayLabel": "Tipo de propiedad",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25667"
+  },
+  {
+    "displayLabel": "Tipo de propiedad",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25682"
+  },
+  {
+    "displayLabel": "Tlaquepaque Centro",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25863"
+  },
+  {
+    "displayLabel": "Toluquilla",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25865"
+  },
+  {
+    "displayLabel": "Valle de La Misericordia",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25869"
+  },
+  {
+    "displayLabel": "Valle del Sur",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25873"
+  },
+  {
+    "displayLabel": "Villa Fontana",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25875"
+  },
+  {
+    "displayLabel": "Álamo Industrial",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25883"
+  },
+  {
+    "displayLabel": "Álamo Super Manzana",
+    "stateSlug": "jalisco",
+    "citySlug": "tlaquepaque",
+    "ln": "25885"
+  },
+  {
+    "displayLabel": "Altamira",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25351"
+  },
+  {
+    "displayLabel": "Bosques de Tonala Sección I",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25369"
+  },
+  {
+    "displayLabel": "Ciudad Aztlán",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25380"
+  },
+  {
+    "displayLabel": "Colimilla",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25381"
+  },
+  {
+    "displayLabel": "Colinas de Tonalá",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25386"
+  },
+  {
+    "displayLabel": "Coyula",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25393"
+  },
+  {
+    "displayLabel": "Educadores de Jalisco",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25400"
+  },
+  {
+    "displayLabel": "El Ahuatan",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25402"
+  },
+  {
+    "displayLabel": "El Barro",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25405"
+  },
+  {
+    "displayLabel": "El Mirador",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25410"
+  },
+  {
+    "displayLabel": "El Moral",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25412"
+  },
+  {
+    "displayLabel": "El Vado",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "92590"
+  },
+  {
+    "displayLabel": "El Zapote",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25420"
+  },
+  {
+    "displayLabel": "Francisco Villa",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25426"
+  },
+  {
+    "displayLabel": "Gallo Colorado",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25429"
+  },
+  {
+    "displayLabel": "Hacienda Del Real",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25434"
+  },
+  {
+    "displayLabel": "Hipódromo",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25438"
+  },
+  {
+    "displayLabel": "Huertas de San Gaspar",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25440"
+  },
+  {
+    "displayLabel": "INFONAVIT Río Nilo",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25442"
+  },
+  {
+    "displayLabel": "Jalisco 1a. Sección",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25444"
+  },
+  {
+    "displayLabel": "Jalisco 2a. Sección",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25445"
+  },
+  {
+    "displayLabel": "Jauja",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25453"
+  },
+  {
+    "displayLabel": "La Cabaña",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25458"
+  },
+  {
+    "displayLabel": "La Gigantera",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25463"
+  },
+  {
+    "displayLabel": "La Hortaliza",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25465"
+  },
+  {
+    "displayLabel": "La Ladrillera",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25466"
+  },
+  {
+    "displayLabel": "La Noria",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25473"
+  },
+  {
+    "displayLabel": "La Presa",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25478"
+  },
+  {
+    "displayLabel": "La Providencia",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25479"
+  },
+  {
+    "displayLabel": "Loma Bonita 1a Sección",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25494"
+  },
+  {
+    "displayLabel": "Loma Dorada Ejidal",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25497"
+  },
+  {
+    "displayLabel": "Loma Dorada Secc A",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25498"
+  },
+  {
+    "displayLabel": "Loma Dorada Secc B",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25499"
+  },
+  {
+    "displayLabel": "Loma Dorada Secc C",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25500"
+  },
+  {
+    "displayLabel": "Lomas Del Manantial",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25505"
+  },
+  {
+    "displayLabel": "Lomas de La Soledad",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25509"
+  },
+  {
+    "displayLabel": "Lomas de San Miguel",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25510"
+  },
+  {
+    "displayLabel": "Lázaro Cárdena",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25533"
+  },
+  {
+    "displayLabel": "Mismaloya",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25544"
+  },
+  {
+    "displayLabel": "Paseo de la Cañada",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25551"
+  },
+  {
+    "displayLabel": "Paseos Del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25552"
+  },
+  {
+    "displayLabel": "Pedregal",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25554"
+  },
+  {
+    "displayLabel": "Pedregal de Santa Marta",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25553"
+  },
+  {
+    "displayLabel": "Pinar de las Palomas",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25558"
+  },
+  {
+    "displayLabel": "Potrero de San Jose",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25574"
+  },
+  {
+    "displayLabel": "Puente Grande",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25586"
+  },
+  {
+    "displayLabel": "Puente Viejo",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25587"
+  },
+  {
+    "displayLabel": "Puerta Sol",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25589"
+  },
+  {
+    "displayLabel": "Rancho La Cruz",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25596"
+  },
+  {
+    "displayLabel": "Residencial el Prado",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25602"
+  },
+  {
+    "displayLabel": "Rey Xolotl",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25603"
+  },
+  {
+    "displayLabel": "San Francisco de la Soledad",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "89182"
+  },
+  {
+    "displayLabel": "San Gaspar",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25616"
+  },
+  {
+    "displayLabel": "San Gaspar de las Flores",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25615"
+  },
+  {
+    "displayLabel": "Santa Cruz de las Huertas",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25617"
+  },
+  {
+    "displayLabel": "Santa Paula",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25619"
+  },
+  {
+    "displayLabel": "Tonalá Centro",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25626"
+  },
+  {
+    "displayLabel": "Tulipanes",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25629"
+  },
+  {
+    "displayLabel": "Urbi Quinta Montecarlo",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25630"
+  },
+  {
+    "displayLabel": "Villas de Oriente",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25643"
+  },
+  {
+    "displayLabel": "Vistas Tonallán",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25644"
+  },
+  {
+    "displayLabel": "Vistas del Pedregal",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "91535"
+  },
+  {
+    "displayLabel": "Vistas del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25645"
+  },
+  {
+    "displayLabel": "Zalatitan",
+    "stateSlug": "jalisco",
+    "citySlug": "tonala",
+    "ln": "25647"
+  },
+  {
+    "displayLabel": "Altavista Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "85529"
+  },
+  {
+    "displayLabel": "Altus Quintas",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24791"
+  },
+  {
+    "displayLabel": "Arboledas 1a Secc",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24792"
+  },
+  {
+    "displayLabel": "Arboledas 2a Secc",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24793"
+  },
+  {
+    "displayLabel": "Arboledas Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "93860"
+  },
+  {
+    "displayLabel": "Arcos de Guadalupe",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24794"
+  },
+  {
+    "displayLabel": "Arenales Tapatíos",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24797"
+  },
+  {
+    "displayLabel": "Argenta Mirador Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "92186"
+  },
+  {
+    "displayLabel": "Atemajac Del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24801"
+  },
+  {
+    "displayLabel": "Belenes U de G",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24809"
+  },
+  {
+    "displayLabel": "Benito Juárez",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24812"
+  },
+  {
+    "displayLabel": "Bosques Del Centinela I",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24816"
+  },
+  {
+    "displayLabel": "Bosques Del Centinela II",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24817"
+  },
+  {
+    "displayLabel": "Casa con uso de suelo",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24827"
+  },
+  {
+    "displayLabel": "Casa en condominio",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24790"
+  },
+  {
+    "displayLabel": "Casa en condominio",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "93358"
+  },
+  {
+    "displayLabel": "Casa en condominio",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "86501"
+  },
+  {
+    "displayLabel": "Casa en condominio",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24804"
+  },
+  {
+    "displayLabel": "Casa en condominio",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "87432"
+  },
+  {
+    "displayLabel": "Casa en condominio",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24829"
+  },
+  {
+    "displayLabel": "Chapalita Inn",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24834"
+  },
+  {
+    "displayLabel": "Chapalita Sur",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24836"
+  },
+  {
+    "displayLabel": "Chapalita de Occidente",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24837"
+  },
+  {
+    "displayLabel": "Ciudad Bugambilia",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "87491"
+  },
+  {
+    "displayLabel": "Ciudad Del Sol",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24838"
+  },
+  {
+    "displayLabel": "Ciudad Granja",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24839"
+  },
+  {
+    "displayLabel": "Colinas de Atemajac",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24847"
+  },
+  {
+    "displayLabel": "Colinas de San Javier",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24850"
+  },
+  {
+    "displayLabel": "Colomos Patria",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24855"
+  },
+  {
+    "displayLabel": "Condominio Puerta Plata",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "85647"
+  },
+  {
+    "displayLabel": "Construcción",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24788"
+  },
+  {
+    "displayLabel": "Copalita",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24862"
+  },
+  {
+    "displayLabel": "Cumbres",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24869"
+  },
+  {
+    "displayLabel": "Diana Nature Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24871"
+  },
+  {
+    "displayLabel": "Don Bosco Vallarta",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24873"
+  },
+  {
+    "displayLabel": "EXITMEX",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24874"
+  },
+  {
+    "displayLabel": "El Bajío",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24877"
+  },
+  {
+    "displayLabel": "El Campanario",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24882"
+  },
+  {
+    "displayLabel": "El Campestre",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "87532"
+  },
+  {
+    "displayLabel": "El Colli Urbano 1a. Sección",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24891"
+  },
+  {
+    "displayLabel": "El Fortín",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24893"
+  },
+  {
+    "displayLabel": "El Mante",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "87508"
+  },
+  {
+    "displayLabel": "El Tigre",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24901"
+  },
+  {
+    "displayLabel": "El Triángulo",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24903"
+  },
+  {
+    "displayLabel": "El Vigía",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24904"
+  },
+  {
+    "displayLabel": "Estrada",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24908"
+  },
+  {
+    "displayLabel": "Ex Hacienda de La Mora",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24910"
+  },
+  {
+    "displayLabel": "Flores del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24911"
+  },
+  {
+    "displayLabel": "Fraccionamiento Bugambilias",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24823"
+  },
+  {
+    "displayLabel": "Fraccionamiento Jardines de Guadalupe",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24953"
+  },
+  {
+    "displayLabel": "Fraccionamiento Real de Valdepeñas",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "92871"
+  },
+  {
+    "displayLabel": "Francisco Sarabia",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "86006"
+  },
+  {
+    "displayLabel": "Guadalajara Technology Park",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "92400"
+  },
+  {
+    "displayLabel": "Hacienda de Las Lomas",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24927"
+  },
+  {
+    "displayLabel": "Industrial los Belenes",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24939"
+  },
+  {
+    "displayLabel": "Jacarandas",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24941"
+  },
+  {
+    "displayLabel": "Jardines Del Sol",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24943"
+  },
+  {
+    "displayLabel": "Jardines Del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24944"
+  },
+  {
+    "displayLabel": "Jardines Tepeyac",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24948"
+  },
+  {
+    "displayLabel": "Jardines Universidad",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24949"
+  },
+  {
+    "displayLabel": "Jardines Vallarta",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24950"
+  },
+  {
+    "displayLabel": "Jardines de Chapalita",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24952"
+  },
+  {
+    "displayLabel": "Jardines de La Patria",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24955"
+  },
+  {
+    "displayLabel": "Jardines de Las Fuentes",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24957"
+  },
+  {
+    "displayLabel": "Jardines de Nuevo México",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24958"
+  },
+  {
+    "displayLabel": "Jardines de San Ignacio",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24961"
+  },
+  {
+    "displayLabel": "Jardín Real",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24968"
+  },
+  {
+    "displayLabel": "Jocotan",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24969"
+  },
+  {
+    "displayLabel": "Juan Manuel Vallarta",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24972"
+  },
+  {
+    "displayLabel": "La Calma",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24976"
+  },
+  {
+    "displayLabel": "La Cima",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24979"
+  },
+  {
+    "displayLabel": "La Giralda",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24986"
+  },
+  {
+    "displayLabel": "La Magdalena",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24995"
+  },
+  {
+    "displayLabel": "La Mojonera",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "24997"
+  },
+  {
+    "displayLabel": "La Palmita",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25001"
+  },
+  {
+    "displayLabel": "La Primavera",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25003"
+  },
+  {
+    "displayLabel": "La Venta Del Astillero",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25006"
+  },
+  {
+    "displayLabel": "Las Cañadas",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25014"
+  },
+  {
+    "displayLabel": "Las Fuentes",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25016"
+  },
+  {
+    "displayLabel": "Las Lomas Club Golf",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25019"
+  },
+  {
+    "displayLabel": "Loma Bonita",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25027"
+  },
+  {
+    "displayLabel": "Lomas Altas",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25030"
+  },
+  {
+    "displayLabel": "Lomas Del Bosque",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25032"
+  },
+  {
+    "displayLabel": "Lomas Del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25037"
+  },
+  {
+    "displayLabel": "Lomas Universidad",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25039"
+  },
+  {
+    "displayLabel": "Lomas de Zapopan",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25048"
+  },
+  {
+    "displayLabel": "Los Almendros",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25052"
+  },
+  {
+    "displayLabel": "Los Girasoles",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25057"
+  },
+  {
+    "displayLabel": "Los Molinos",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25061"
+  },
+  {
+    "displayLabel": "Los Robles",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25066"
+  },
+  {
+    "displayLabel": "Los Robles Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "93741"
+  },
+  {
+    "displayLabel": "Marcelino Garcia Barragán",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25069"
+  },
+  {
+    "displayLabel": "Mariano Otero",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25070"
+  },
+  {
+    "displayLabel": "Mirador Del Sol",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25076"
+  },
+  {
+    "displayLabel": "Miramar",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25082"
+  },
+  {
+    "displayLabel": "Nextipac",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25092"
+  },
+  {
+    "displayLabel": "Nueva Galicia",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25096"
+  },
+  {
+    "displayLabel": "Nuevo México",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25098"
+  },
+  {
+    "displayLabel": "Olivos Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "92973"
+  },
+  {
+    "displayLabel": "Parques Del Centinela",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25108"
+  },
+  {
+    "displayLabel": "Parques Vallarta",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "94224"
+  },
+  {
+    "displayLabel": "Parques de Tesistán",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25111"
+  },
+  {
+    "displayLabel": "Paseos del Sol",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25116"
+  },
+  {
+    "displayLabel": "Pinar de La Venta",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25125"
+  },
+  {
+    "displayLabel": "Plaza Guadalupe",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25128"
+  },
+  {
+    "displayLabel": "Prados Tepeyac",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25134"
+  },
+  {
+    "displayLabel": "Prados Vallarta",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25135"
+  },
+  {
+    "displayLabel": "Puerta Plata",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "92879"
+  },
+  {
+    "displayLabel": "Puerta de Hierro",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25141"
+  },
+  {
+    "displayLabel": "Puerta del Bosque",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25142"
+  },
+  {
+    "displayLabel": "Puerta del Valle",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25145"
+  },
+  {
+    "displayLabel": "Puerta las Lomas",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "92243"
+  },
+  {
+    "displayLabel": "Puertas Del Tule",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25146"
+  },
+  {
+    "displayLabel": "Rancho Contento",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "85470"
+  },
+  {
+    "displayLabel": "Real Vallarta",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25155"
+  },
+  {
+    "displayLabel": "Real de Valdepeñas",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25157"
+  },
+  {
+    "displayLabel": "Residencial Cordilleras",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25159"
+  },
+  {
+    "displayLabel": "Residencial Loma Bonita",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25162"
+  },
+  {
+    "displayLabel": "Residencial Poniente",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25167"
+  },
+  {
+    "displayLabel": "Residencial Victoria",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25171"
+  },
+  {
+    "displayLabel": "Rinconada Del Parque",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25176"
+  },
+  {
+    "displayLabel": "Rinconada Santa Rita",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25186"
+  },
+  {
+    "displayLabel": "Royal Country",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25200"
+  },
+  {
+    "displayLabel": "San Esteban",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25202"
+  },
+  {
+    "displayLabel": "San Francisco Tesistán",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25203"
+  },
+  {
+    "displayLabel": "San Juan de Ocotan",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25210"
+  },
+  {
+    "displayLabel": "San Miguel de La Colina",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25212"
+  },
+  {
+    "displayLabel": "Santa Ana Tepetitlán",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25215"
+  },
+  {
+    "displayLabel": "Santa Fe",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25218"
+  },
+  {
+    "displayLabel": "Santa Isabel",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25219"
+  },
+  {
+    "displayLabel": "Santa Lucia",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "87763"
+  },
+  {
+    "displayLabel": "Seattle",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25226"
+  },
+  {
+    "displayLabel": "Solares",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25229"
+  },
+  {
+    "displayLabel": "Tesistan",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "90090"
+  },
+  {
+    "displayLabel": "Vallarta Universidad",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25247"
+  },
+  {
+    "displayLabel": "Valle Imperial",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25249"
+  },
+  {
+    "displayLabel": "Valle Real",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25250"
+  },
+  {
+    "displayLabel": "Valle de los Molinos",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25254"
+  },
+  {
+    "displayLabel": "Villa Universitaria",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25265"
+  },
+  {
+    "displayLabel": "Virreyes Residencial",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25285"
+  },
+  {
+    "displayLabel": "Zapopan Centro",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "25292"
+  },
+  {
+    "displayLabel": "Zapopan Industrial Norte",
+    "stateSlug": "jalisco",
+    "citySlug": "zapopan",
+    "ln": "89736"
+  }
+]

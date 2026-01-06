@@ -1,0 +1,202 @@
+# main.py
+from datetime import datetime
+from typing import List, Optional
+
+from fastapi import FastAPI, Query, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
+
+from models import (
+    SearchItem,
+    SearchMeta,
+    SearchResponse,
+    PropertyDetail,
+    ResolveResponse,
+)
+from locations import suggest_locations
+from easybroker_client import search_properties, get_property_detail
+from config import get_settings
+
+settings = get_settings()
+
+app = FastAPI(
+    title="Hauss API",
+    description="API interna de Hauss.mx para búsquedas y propiedades",
+    version="0.2.0",
+)
+
+# CORS: ajusta allow_origins para tus dominios reales
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+
+# 1) SUGERENCIAS DE UBICACIÓN
+@app.get("/api/suggest/locations")
+def api_suggest_locations(
+    q: str = Query(..., min_length=1),
+    state: Optional[str] = None,
+    city: Optional[str] = None,
+    limit: int = Query(10, ge=1, le=50),
+):
+    items = suggest_locations(q=q, state=state, city=city, limit=limit)
+    return {"ok": True, "items": [i.dict() for i in items]}
+
+
+# 2) SEARCH PROPERTIES (MEJORADO)
+@app.get("/api/search", response_model=SearchResponse)
+def api_search(
+    operation: Optional[str] = Query(
+        None,
+        regex="^(buy|rent)$",
+        description="buy | rent (se mapea a sale/rent en EasyBroker)",
+    ),
+
+    # De momento solo para tu UX, no se mandan a EasyBroker
+    state: Optional[str] = None,
+    city: Optional[str] = None,
+    neighborhood: Optional[str] = None,
+    ln: Optional[str] = None,
+
+    property_types: Optional[List[str]] = Query(
+        None,
+        description="Ej: Casa, Departamento, Local comercial",
+    ),
+
+    statuses: Optional[List[str]] = Query(
+        None,
+        description="Ej: published, not_published, archived",
+    ),
+
+    updated_after: Optional[datetime] = Query(
+        None,
+        description="ISO8601, p.ej. 2024-01-01T00:00:00",
+    ),
+    updated_before: Optional[datetime] = Query(
+        None,
+        description="ISO8601, p.ej. 2024-12-31T23:59:59",
+    ),
+
+    min_price: Optional[int] = Query(None, ge=0),
+    max_price: Optional[int] = Query(None, ge=0),
+
+    min_bedrooms: Optional[int] = Query(None, ge=0),
+    min_bathrooms: Optional[int] = Query(None, ge=0),
+    min_parking_spaces: Optional[int] = Query(None, ge=0),
+
+    min_construction_size: Optional[float] = Query(None, ge=0),
+    max_construction_size: Optional[float] = Query(None, ge=0),
+    min_lot_size: Optional[float] = Query(None, ge=0),
+    max_lot_size: Optional[float] = Query(None, ge=0),
+
+    page: int = Query(1, ge=1),
+    limit: int = Query(10, ge=1, le=50),
+):
+    updated_after_str = updated_after.isoformat() if updated_after else None
+    updated_before_str = updated_before.isoformat() if updated_before else None
+
+    try:
+        eb_data = search_properties(
+            operation=operation,
+            property_types=property_types,
+            statuses=statuses,
+            updated_after=updated_after_str,
+            updated_before=updated_before_str,
+            min_price=min_price,
+            max_price=max_price,
+            min_bedrooms=min_bedrooms,
+            min_bathrooms=min_bathrooms,
+            min_parking_spaces=min_parking_spaces,
+            min_construction_size=min_construction_size,
+            max_construction_size=max_construction_size,
+            min_lot_size=min_lot_size,
+            max_lot_size=max_lot_size,
+            page=page,
+            limit=limit,
+        )
+    except Exception as e:
+        raise HTTPException(status_code=502, detail=f"Error consultando EasyBroker: {e}")
+
+    pagination = eb_data.get("pagination", {}) or {}
+    content = eb_data.get("content", []) or []
+
+    items: List[SearchItem] = []
+    for p in content:
+        loc = p.get("location", {}) or {}
+        title_image = p.get("title_image", {}) or {}
+
+        item = SearchItem(
+            id=f"eb_{p.get('public_id')}",
+            source="easybroker",
+            easybroker_id=p.get("public_id"),
+            url=p.get("public_url"),
+
+            operation=p.get("operation_type") or "",
+            title=p.get("title") or "",
+            price=p.get("display_price"),
+            currency="MXN",
+
+            state=loc.get("state"),
+            state_slug=None,
+            city=loc.get("city"),
+            city_slug=None,
+            neighborhood=loc.get("neighborhood"),
+            neighborhood_slug=None,
+            ln=None,
+
+            bedrooms=p.get("bedrooms"),
+            bathrooms=p.get("bathrooms"),
+            parking_spaces=p.get("parking_spaces"),
+            construction_m2=p.get("construction_size"),
+            land_m2=p.get("lot_size"),
+            thumbnail_url=title_image.get("url"),
+        )
+        items.append(item)
+
+    meta = SearchMeta(
+        total=pagination.get("total", len(items)),
+        page=pagination.get("page", page),
+        limit=pagination.get("limit", limit),
+        has_more=pagination.get("next_page") is not None,
+    )
+
+    return SearchResponse(ok=True, meta=meta, items=items)
+
+
+# 3) PROPERTY DETAIL
+@app.get("/api/properties/{property_id}", response_model=PropertyDetail)
+def api_property_detail(property_id: str):
+    try:
+        data = get_property_detail(property_id)
+    except Exception as e:
+        raise HTTPException(status_code=502, detail=f"Error consultando EasyBroker: {e}")
+
+    return PropertyDetail(ok=True, property=data)
+
+
+# 4) RESOLVE URL HAUSS
+@app.get("/api/resolve", response_model=ResolveResponse)
+def api_resolve(
+    ln: str = Query(...),
+    state_slug: str = Query(...),
+    city_slug: str = Query(...),
+    borough_slug: Optional[str] = Query(None),
+    operation: str = Query(..., regex="^(buy|rent)$"),
+):
+    if operation == "buy":
+        base = "https://www.hauss.mx/properties"
+    else:
+        base = "https://www.hauss.mx/rentals"
+
+    if borough_slug:
+        url = f"{base}/mexico/{city_slug}/{borough_slug}?ln={ln}&sort_by=published_at-desc"
+    else:
+        url = f"{base}/mexico/{state_slug}/{city_slug}?ln={ln}&sort_by=published_at-desc"
+
+    return ResolveResponse(ok=True, url=url)
+
+
+

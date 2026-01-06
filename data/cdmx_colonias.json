@@ -1,0 +1,5342 @@
+[
+  {
+    "label": "1a Ampliación Presidentes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80295"
+  },
+  {
+    "label": "2a Del Moral del Pueblo de Tetelpan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80299"
+  },
+  {
+    "label": "Ampliación Jalalpa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80314"
+  },
+  {
+    "label": "Ampliación Las Aguilas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80317"
+  },
+  {
+    "label": "Ampliación Piloto Adolfo López Mateos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80319"
+  },
+  {
+    "label": "Bejero del Pueblo Santa Fe",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80332"
+  },
+  {
+    "label": "Bosques de Tarango",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80338"
+  },
+  {
+    "label": "Canutillo 2a Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80342"
+  },
+  {
+    "label": "Canutillo 3a Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80343"
+  },
+  {
+    "label": "Casa con uso de suelo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80349"
+  },
+  {
+    "label": "Casa con uso de suelo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80386"
+  },
+  {
+    "label": "Casa en condominio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80306"
+  },
+  {
+    "label": "Casa en condominio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80309"
+  },
+  {
+    "label": "Casa en condominio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80311"
+  },
+  {
+    "label": "Casa en condominio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80326"
+  },
+  {
+    "label": "Casa en condominio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80328"
+  },
+  {
+    "label": "Casa en condominio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80340"
+  },
+  {
+    "label": "Casa en condominio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80379"
+  },
+  {
+    "label": "Colina del Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80350"
+  },
+  {
+    "label": "Colinas de Tarango",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80351"
+  },
+  {
+    "label": "Construcción",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80325"
+  },
+  {
+    "label": "Corpus Christy",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80353"
+  },
+  {
+    "label": "Cove",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80354"
+  },
+  {
+    "label": "Cristo Rey",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80355"
+  },
+  {
+    "label": "Cuevitas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80356"
+  },
+  {
+    "label": "Dos Ríos del Pueblo Santa Lucía",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80358"
+  },
+  {
+    "label": "Ejido San Mateo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "93014"
+  },
+  {
+    "label": "El Cuernito",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80360"
+  },
+  {
+    "label": "El Encino del Pueblo Tetelpan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80361"
+  },
+  {
+    "label": "El Olivarito",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80363"
+  },
+  {
+    "label": "El Piru 2a Ampliación",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80364"
+  },
+  {
+    "label": "El Rincón",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80369"
+  },
+  {
+    "label": "Estado de Hidalgo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80375"
+  },
+  {
+    "label": "Ex-Hacienda de Guadalupe Chimalistac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80376"
+  },
+  {
+    "label": "Ex-Hacienda de Tarango",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80377"
+  },
+  {
+    "label": "Flor de Maria",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80378"
+  },
+  {
+    "label": "José Maria Pino Suárez",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80396"
+  },
+  {
+    "label": "La Herradura del Pueblo Tetelpan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80402"
+  },
+  {
+    "label": "La Joya",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80404"
+  },
+  {
+    "label": "La Martinica",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80406"
+  },
+  {
+    "label": "Las Aguilas 1a Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80415"
+  },
+  {
+    "label": "Las Américas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80418"
+  },
+  {
+    "label": "Las Haciendas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80419"
+  },
+  {
+    "label": "Las Águilas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80420"
+  },
+  {
+    "label": "Local en centro comercial",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80382"
+  },
+  {
+    "label": "Local en centro comercial",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80395"
+  },
+  {
+    "label": "Lomas Axomiatla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80424"
+  },
+  {
+    "label": "Lomas de Becerra",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80425"
+  },
+  {
+    "label": "Lomas de Guadalupe",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80428"
+  },
+  {
+    "label": "Lomas de La Era",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80429"
+  },
+  {
+    "label": "Lomas de Plateros",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80431"
+  },
+  {
+    "label": "Lomas de Puerta Grande",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80432"
+  },
+  {
+    "label": "Lomas de San Ángel Inn",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80433"
+  },
+  {
+    "label": "Lomas de Santa Fe",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80434"
+  },
+  {
+    "label": "Lomas de Tarango",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80437"
+  },
+  {
+    "label": "Lomas de Tetelpan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "87692"
+  },
+  {
+    "label": "Lomas de las Águilas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80438"
+  },
+  {
+    "label": "Lomas de los Angeles del Pueblo Tetelpan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80439"
+  },
+  {
+    "label": "Lomas de los Cedros",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80440"
+  },
+  {
+    "label": "Loreto",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80441"
+  },
+  {
+    "label": "Los Alpes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80442"
+  },
+  {
+    "label": "Los Cedros",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80443"
+  },
+  {
+    "label": "Merced Gómez",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80448"
+  },
+  {
+    "label": "Miguel Hidalgo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80450"
+  },
+  {
+    "label": "Minas Cristo Rey",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80451"
+  },
+  {
+    "label": "Molino de Rosas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80453"
+  },
+  {
+    "label": "Molino de Santo Domingo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80454"
+  },
+  {
+    "label": "Ocotillos del Pueblo Tetelpan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80457"
+  },
+  {
+    "label": "Olivar de los Padres",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80458"
+  },
+  {
+    "label": "Olivar del Conde 2a Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80460"
+  },
+  {
+    "label": "Palmas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80462"
+  },
+  {
+    "label": "Paraíso",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80463"
+  },
+  {
+    "label": "Paseo de las Lomas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80464"
+  },
+  {
+    "label": "Pedregal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80465"
+  },
+  {
+    "label": "Pilares Águilas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "94412"
+  },
+  {
+    "label": "Progreso Tizapan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80472"
+  },
+  {
+    "label": "Pólvora",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80478"
+  },
+  {
+    "label": "Rancho San Francisco Pueblo San Bartolo Ameyalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80481"
+  },
+  {
+    "label": "Rancho del Carmen del Pueblo San Bartolo Ameyalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80482"
+  },
+  {
+    "label": "Sacramento",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80491"
+  },
+  {
+    "label": "San Agustín del Pueblo Tetelpan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80492"
+  },
+  {
+    "label": "San Angel Inn",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80493"
+  },
+  {
+    "label": "San Bartolo Ameyalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80495"
+  },
+  {
+    "label": "San Clemente Norte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80496"
+  },
+  {
+    "label": "San Clemente Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80497"
+  },
+  {
+    "label": "San Jerónimo Aculco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80499"
+  },
+  {
+    "label": "San José del Olivar",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80500"
+  },
+  {
+    "label": "San Pedro de los Pinos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80501"
+  },
+  {
+    "label": "San Ángel (80)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80494"
+  },
+  {
+    "label": "Santa Fe (295)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80507"
+  },
+  {
+    "label": "Santa Fe Centro Ciudad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80502"
+  },
+  {
+    "label": "Santa Fe La Loma",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80504"
+  },
+  {
+    "label": "Santa Fe Peña Blanca",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80505"
+  },
+  {
+    "label": "Santa Lucia",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80508"
+  },
+  {
+    "label": "Santa María Nonoalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80510"
+  },
+  {
+    "label": "Santa Rosa Xochiac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80511"
+  },
+  {
+    "label": "Tetelpan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80519"
+  },
+  {
+    "label": "Tipo de propiedad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80302"
+  },
+  {
+    "label": "Tipo de propiedad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80308"
+  },
+  {
+    "label": "Tipo de propiedad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80346"
+  },
+  {
+    "label": "Tipo de propiedad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80388"
+  },
+  {
+    "label": "Tipo de propiedad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80410"
+  },
+  {
+    "label": "Tizampampano del Pueblo Tetelpan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80520"
+  },
+  {
+    "label": "Tizapan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80521"
+  },
+  {
+    "label": "Tlacopac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80522"
+  },
+  {
+    "label": "Torres de Potrero",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80528"
+  },
+  {
+    "label": "Villa Verdún",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "alvaro-obregon",
+    "ln": "80534"
+  },
+  {
+    "label": "Aguilera",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81131"
+  },
+  {
+    "label": "Ampliación Cosmopolita",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81133"
+  },
+  {
+    "label": "Ampliación Del Gas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81134"
+  },
+  {
+    "label": "Ampliación Petrolera",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81135"
+  },
+  {
+    "label": "Ampliación San Pedro Xalpa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81136"
+  },
+  {
+    "label": "Angel Zimbron",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81137"
+  },
+  {
+    "label": "Casa con uso de suelo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81145"
+  },
+  {
+    "label": "Casa en condominio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81151"
+  },
+  {
+    "label": "Construcción",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81132"
+  },
+  {
+    "label": "Construcción",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81138"
+  },
+  {
+    "label": "Construcción",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81148"
+  },
+  {
+    "label": "Construcción",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81153"
+  },
+  {
+    "label": "El Rosario",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81154"
+  },
+  {
+    "label": "Huautla de las Salinas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81161"
+  },
+  {
+    "label": "Industrial San Antonio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81163"
+  },
+  {
+    "label": "Industrial Vallejo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81164"
+  },
+  {
+    "label": "Jardín Azpeitia",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81166"
+  },
+  {
+    "label": "La Preciosa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81169"
+  },
+  {
+    "label": "La Providencia",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81170"
+  },
+  {
+    "label": "La Raza",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81171"
+  },
+  {
+    "label": "Libertad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81176"
+  },
+  {
+    "label": "Local en centro comercial",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81144"
+  },
+  {
+    "label": "Los Reyes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81178"
+  },
+  {
+    "label": "Lázaro Cárdenas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81179"
+  },
+  {
+    "label": "Miguel Hidalgo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81181"
+  },
+  {
+    "label": "Nextengo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81184"
+  },
+  {
+    "label": "Nueva España",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81186"
+  },
+  {
+    "label": "Nueva Santa Maria",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81187"
+  },
+  {
+    "label": "Obrero Popular",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81189"
+  },
+  {
+    "label": "Pasteros",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81192"
+  },
+  {
+    "label": "Porvenir",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81197"
+  },
+  {
+    "label": "Pro-Hogar",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81201"
+  },
+  {
+    "label": "Reynosa Tamaulipas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81203"
+  },
+  {
+    "label": "San Andrés",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81208"
+  },
+  {
+    "label": "San Francisco Tetecala",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81212"
+  },
+  {
+    "label": "San Francisco Xocotitla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81213"
+  },
+  {
+    "label": "San Isidro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81214"
+  },
+  {
+    "label": "San Juan Tlihuaca",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81215"
+  },
+  {
+    "label": "San Marcos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81216"
+  },
+  {
+    "label": "San Martín Xochinahuac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81217"
+  },
+  {
+    "label": "San Miguel Amantla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81219"
+  },
+  {
+    "label": "San Pablo Xalpa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81220"
+  },
+  {
+    "label": "San Pedro Xalpa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81221"
+  },
+  {
+    "label": "San Rafael",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81222"
+  },
+  {
+    "label": "San Salvador Xochimanca",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81223"
+  },
+  {
+    "label": "San Sebastián",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81224"
+  },
+  {
+    "label": "San Álvaro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81225"
+  },
+  {
+    "label": "Santa Bárbara",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81227"
+  },
+  {
+    "label": "Santa Catarina",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81228"
+  },
+  {
+    "label": "Santa Cruz de las Salinas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81230"
+  },
+  {
+    "label": "Santa Ines",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81231"
+  },
+  {
+    "label": "Santa Lucia",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81232"
+  },
+  {
+    "label": "Santa Maria Malinalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81233"
+  },
+  {
+    "label": "Santiago Ahuizotla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81234"
+  },
+  {
+    "label": "Santo Domingo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81235"
+  },
+  {
+    "label": "Santo Tomas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81236"
+  },
+  {
+    "label": "Sindicato Mexicano de Electricistas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81238"
+  },
+  {
+    "label": "Tepantongo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81239"
+  },
+  {
+    "label": "Tezozomoc",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81240"
+  },
+  {
+    "label": "Tierra Nueva",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81242"
+  },
+  {
+    "label": "Tipo de propiedad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81141"
+  },
+  {
+    "label": "Tipo de propiedad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81147"
+  },
+  {
+    "label": "Tipo de propiedad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81149"
+  },
+  {
+    "label": "Tlatilco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81243"
+  },
+  {
+    "label": "Trabajadores de Hierro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81245"
+  },
+  {
+    "label": "Un Hogar Para Cada Trabajador",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81247"
+  },
+  {
+    "label": "Unidad Cuitlahuac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81248"
+  },
+  {
+    "label": "Victoria de las Democracias",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "azcapotzalco",
+    "ln": "81249"
+  },
+  {
+    "label": "8 de Agosto",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81252"
+  },
+  {
+    "label": "Acacias",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81253"
+  },
+  {
+    "label": "Actipan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81254"
+  },
+  {
+    "label": "Albert",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81255"
+  },
+  {
+    "label": "Ampliación Napoles",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81256"
+  },
+  {
+    "label": "Américas Unidas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81257"
+  },
+  {
+    "label": "Atenor Salas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81258"
+  },
+  {
+    "label": "Ciudad de los Deportes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81260"
+  },
+  {
+    "label": "Crédito Constructor",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81261"
+  },
+  {
+    "label": "Del Carmen",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81262"
+  },
+  {
+    "label": "Del Valle (481)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "82165"
+  },
+  {
+    "label": "Del Valle Centro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81264"
+  },
+  {
+    "label": "Del Valle Norte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81265"
+  },
+  {
+    "label": "Del Valle Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81266"
+  },
+  {
+    "label": "Ermita",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81267"
+  },
+  {
+    "label": "Esperanza",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81268"
+  },
+  {
+    "label": "Extremadura Insurgentes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81269"
+  },
+  {
+    "label": "General Anaya",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81270"
+  },
+  {
+    "label": "General Pedro María Anaya",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "93354"
+  },
+  {
+    "label": "Independencia",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81271"
+  },
+  {
+    "label": "Insurgentes Mixcoac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81272"
+  },
+  {
+    "label": "Insurgentes San Borja",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81273"
+  },
+  {
+    "label": "Iztaccihuatl",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81274"
+  },
+  {
+    "label": "Josefa Ortiz de Domínguez",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81275"
+  },
+  {
+    "label": "Letrán Valle",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81276"
+  },
+  {
+    "label": "Merced Gómez",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81277"
+  },
+  {
+    "label": "Miguel Alemán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81278"
+  },
+  {
+    "label": "Miravalle",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81279"
+  },
+  {
+    "label": "Mixcoac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81280"
+  },
+  {
+    "label": "Moderna",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81281"
+  },
+  {
+    "label": "Narvarte (143)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "82167"
+  },
+  {
+    "label": "Narvarte Oriente",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81284"
+  },
+  {
+    "label": "Narvarte Poniente",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81285"
+  },
+  {
+    "label": "Nativitas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81286"
+  },
+  {
+    "label": "Niños Héroes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81287"
+  },
+  {
+    "label": "Nochebuena",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81288"
+  },
+  {
+    "label": "Nápoles (188)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81283"
+  },
+  {
+    "label": "Periodista",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81289"
+  },
+  {
+    "label": "Piedad Narvarte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81290"
+  },
+  {
+    "label": "Portales (54)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "82166"
+  },
+  {
+    "label": "Portales Norte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81291"
+  },
+  {
+    "label": "Portales Oriente",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81292"
+  },
+  {
+    "label": "Portales Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81293"
+  },
+  {
+    "label": "Postal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81294"
+  },
+  {
+    "label": "Residencial Emperadores",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81295"
+  },
+  {
+    "label": "San José Insurgentes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81296"
+  },
+  {
+    "label": "San Juan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81297"
+  },
+  {
+    "label": "San Pedro de los Pinos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81298"
+  },
+  {
+    "label": "San Simón Ticumac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81299"
+  },
+  {
+    "label": "Santa Cruz Atoyac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81300"
+  },
+  {
+    "label": "Santa Maria Nonoalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81301"
+  },
+  {
+    "label": "Tlacoquemecatl",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81302"
+  },
+  {
+    "label": "Vertiz Narvarte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81304"
+  },
+  {
+    "label": "Villa de Cortes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81305"
+  },
+  {
+    "label": "Xoco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81306"
+  },
+  {
+    "label": "Zacahuitzco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81307"
+  },
+  {
+    "label": "Álamos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "benito-juarez",
+    "ln": "81308"
+  },
+  {
+    "label": "Adolfo Ruiz Cortines",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81311"
+  },
+  {
+    "label": "Ajusco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81313"
+  },
+  {
+    "label": "Atlántida",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81316"
+  },
+  {
+    "label": "Avante",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81317"
+  },
+  {
+    "label": "Barrio La Concepción",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81318"
+  },
+  {
+    "label": "Barrio Oxtopulco Universidad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81319"
+  },
+  {
+    "label": "Barrio San Lucas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81320"
+  },
+  {
+    "label": "Barrio Santa Catarina",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81321"
+  },
+  {
+    "label": "Barrio del Niño Jesús",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81322"
+  },
+  {
+    "label": "Bosques de Tetlameya",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81323"
+  },
+  {
+    "label": "Cafetales",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81324"
+  },
+  {
+    "label": "Campestre Churubusco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81325"
+  },
+  {
+    "label": "Campestre Coyoacán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81326"
+  },
+  {
+    "label": "Churubusco Country Club",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81329"
+  },
+  {
+    "label": "Ciudad Jardín",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81330"
+  },
+  {
+    "label": "Copilco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81335"
+  },
+  {
+    "label": "Copilco El Bajo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81332"
+  },
+  {
+    "label": "Copilco Universidad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81334"
+  },
+  {
+    "label": "Cuadrante de San Francisco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81336"
+  },
+  {
+    "label": "Culhuacán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81339"
+  },
+  {
+    "label": "Culhuacán CTM Canal Nacional",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81338"
+  },
+  {
+    "label": "Culhuacán CTM Sección X-A",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "93590"
+  },
+  {
+    "label": "Del Carmen",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81340"
+  },
+  {
+    "label": "Educación",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81342"
+  },
+  {
+    "label": "El Caracol",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81343"
+  },
+  {
+    "label": "El Centinela",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81344"
+  },
+  {
+    "label": "El Mirador",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81346"
+  },
+  {
+    "label": "El Parque de Coyoacán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81347"
+  },
+  {
+    "label": "El Reloj",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81348"
+  },
+  {
+    "label": "El Rosario",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81349"
+  },
+  {
+    "label": "El Rosedal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81350"
+  },
+  {
+    "label": "Espartaco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81354"
+  },
+  {
+    "label": "Ex-Ejido de San Francisco Culhuacán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81355"
+  },
+  {
+    "label": "Ex-Ejido de Santa Ursula Coapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81357"
+  },
+  {
+    "label": "Ex-Hacienda Coapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81358"
+  },
+  {
+    "label": "Fortín de Chimalistac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81359"
+  },
+  {
+    "label": "Girasoles II",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "94321"
+  },
+  {
+    "label": "Haciendas de Coyoacán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81361"
+  },
+  {
+    "label": "Insurgentes Cuicuilco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81365"
+  },
+  {
+    "label": "Integración Latinoamericana",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81367"
+  },
+  {
+    "label": "Jardines de Coyoacán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81368"
+  },
+  {
+    "label": "Jardines del Pedregal de San Ángel",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81369"
+  },
+  {
+    "label": "La Candelaria",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "93286"
+  },
+  {
+    "label": "Los Cedros",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81374"
+  },
+  {
+    "label": "Los Girasoles",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81377"
+  },
+  {
+    "label": "Los Olivos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81378"
+  },
+  {
+    "label": "Los Reyes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "93588"
+  },
+  {
+    "label": "Olímpica",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81386"
+  },
+  {
+    "label": "Parque San Andrés",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81388"
+  },
+  {
+    "label": "Paseos de Taxqueña",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81389"
+  },
+  {
+    "label": "Pedregal de Carrasco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81390"
+  },
+  {
+    "label": "Pedregal de San Francisco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81394"
+  },
+  {
+    "label": "Pedregal de Santa Ursula",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81395"
+  },
+  {
+    "label": "Pedregal de Santo Domingo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81396"
+  },
+  {
+    "label": "Petrolera Taxqueña",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81399"
+  },
+  {
+    "label": "Prado Churubusco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81400"
+  },
+  {
+    "label": "Prados de Coyoacán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81401"
+  },
+  {
+    "label": "Presidentes Ejidales",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81402"
+  },
+  {
+    "label": "Pueblo La Candelaria",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81403"
+  },
+  {
+    "label": "Pueblo de San Pablo Tepetlapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81404"
+  },
+  {
+    "label": "Pueblo de Santa Ursula Coapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81405"
+  },
+  {
+    "label": "Pueblo de los Reyes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81406"
+  },
+  {
+    "label": "Residencial la Cantera",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81407"
+  },
+  {
+    "label": "Rinconada de los Reyes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81408"
+  },
+  {
+    "label": "Romero de Terreros",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81411"
+  },
+  {
+    "label": "STUNAM",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81413"
+  },
+  {
+    "label": "San Diego Churubusco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81414"
+  },
+  {
+    "label": "San Francisco Culhuacán Barrio de La Magdalena",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81415"
+  },
+  {
+    "label": "Santa Catarina",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "91537"
+  },
+  {
+    "label": "Santa Cecilia",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81420"
+  },
+  {
+    "label": "Santa Úrsula Coapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "91604"
+  },
+  {
+    "label": "Torres de Chimalistac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81425"
+  },
+  {
+    "label": "Viejo Ejido de Santa Ursula Coapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81427"
+  },
+  {
+    "label": "Villa Coyoacán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81428"
+  },
+  {
+    "label": "Villa Quietud",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81430"
+  },
+  {
+    "label": "Villa de San Francisco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81431"
+  },
+  {
+    "label": "Xotepingo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "coyoacan",
+    "ln": "81438"
+  },
+  {
+    "label": "Abdias Garcia Soto",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81441"
+  },
+  {
+    "label": "Adolfo López Mateos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81442"
+  },
+  {
+    "label": "Agua Bendita",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81443"
+  },
+  {
+    "label": "Ahuatenco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "86874"
+  },
+  {
+    "label": "Ampliación el Yaqui",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81446"
+  },
+  {
+    "label": "Bosques de las Lomas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81447"
+  },
+  {
+    "label": "Campestre Palo Alto",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81448"
+  },
+  {
+    "label": "Club de Golf Bosques",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81449"
+  },
+  {
+    "label": "Contadero",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81450"
+  },
+  {
+    "label": "Cooperativa Palo Alto",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81451"
+  },
+  {
+    "label": "Cruz Blanca",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81452"
+  },
+  {
+    "label": "Cruz Manca",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81453"
+  },
+  {
+    "label": "Cuajimalpa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81454"
+  },
+  {
+    "label": "Cumbres Reforma",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81455"
+  },
+  {
+    "label": "El Molinito",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81456"
+  },
+  {
+    "label": "El Molino",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81457"
+  },
+  {
+    "label": "El Tianguillo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81458"
+  },
+  {
+    "label": "El Yaqui",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81459"
+  },
+  {
+    "label": "Granjas Navidad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81461"
+  },
+  {
+    "label": "Granjas Palo Alto",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81462"
+  },
+  {
+    "label": "Jardines de la Palma",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81463"
+  },
+  {
+    "label": "Jesús del Monte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81464"
+  },
+  {
+    "label": "José Maria Castorena",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81465"
+  },
+  {
+    "label": "La Manzanita",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81466"
+  },
+  {
+    "label": "La Rosita",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "85161"
+  },
+  {
+    "label": "Las Maromas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81470"
+  },
+  {
+    "label": "Las Tinajas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81471"
+  },
+  {
+    "label": "Locaxco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81472"
+  },
+  {
+    "label": "Loma del Padre",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81473"
+  },
+  {
+    "label": "Lomas de Memetla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81474"
+  },
+  {
+    "label": "Lomas de San Pedro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81475"
+  },
+  {
+    "label": "Lomas de Vista Hermosa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81476"
+  },
+  {
+    "label": "Lomas del Chamizal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81477"
+  },
+  {
+    "label": "Manzanastitla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81478"
+  },
+  {
+    "label": "Nueva Rosita",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81480"
+  },
+  {
+    "label": "Prados de La Montaña",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81481"
+  },
+  {
+    "label": "Rincón de las Lomas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81482"
+  },
+  {
+    "label": "San José de los Cedros",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81483"
+  },
+  {
+    "label": "San Lorenzo Acopilco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81484"
+  },
+  {
+    "label": "San Mateo Tlaltenango",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81485"
+  },
+  {
+    "label": "San Pedro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81487"
+  },
+  {
+    "label": "Santa Fe Cuajimalpa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81488"
+  },
+  {
+    "label": "Santa Rosa Xochiac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81489"
+  },
+  {
+    "label": "Villas de Cuajimalpa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81492"
+  },
+  {
+    "label": "Zentlapatl",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuajimalpa-de-morelos",
+    "ln": "81494"
+  },
+  {
+    "label": "Algarin",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81495"
+  },
+  {
+    "label": "Ampliación Asturias",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81496"
+  },
+  {
+    "label": "Asturias",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81497"
+  },
+  {
+    "label": "Atlampa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81498"
+  },
+  {
+    "label": "Buenavista",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81499"
+  },
+  {
+    "label": "Buenos Aires",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81500"
+  },
+  {
+    "label": "Centro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "93657"
+  },
+  {
+    "label": "Centro (Área 1)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "93592"
+  },
+  {
+    "label": "Centro (Área 2)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "93658"
+  },
+  {
+    "label": "Centro (Área 3)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "93659"
+  },
+  {
+    "label": "Centro (Área 4)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81502"
+  },
+  {
+    "label": "Centro (Área 8)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "88566"
+  },
+  {
+    "label": "Centro Urbano Benito Juárez",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81501"
+  },
+  {
+    "label": "Condesa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "92734"
+  },
+  {
+    "label": "Cuauhtémoc (265)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81504"
+  },
+  {
+    "label": "Doctores",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81505"
+  },
+  {
+    "label": "Esperanza",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81506"
+  },
+  {
+    "label": "Ex-Hipódromo de Peralvillo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81507"
+  },
+  {
+    "label": "Felipe Pescador",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81508"
+  },
+  {
+    "label": "Guerrero",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81509"
+  },
+  {
+    "label": "Hipódromo Condesa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "87820"
+  },
+  {
+    "label": "Hipódromo (19)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "89735"
+  },
+  {
+    "label": "Maza",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81513"
+  },
+  {
+    "label": "Morelos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81514"
+  },
+  {
+    "label": "Nonoalco Tlatelolco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81515"
+  },
+  {
+    "label": "Obrera",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81516"
+  },
+  {
+    "label": "Peralvillo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81518"
+  },
+  {
+    "label": "Renacimiento",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "93000"
+  },
+  {
+    "label": "Roma Norte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81520"
+  },
+  {
+    "label": "Roma Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81521"
+  },
+  {
+    "label": "S. Rafael (38)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81522"
+  },
+  {
+    "label": "San Simón Tolnahuac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81523"
+  },
+  {
+    "label": "Santa Maria Insurgentes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81524"
+  },
+  {
+    "label": "Santa Maria La Ribera",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81525"
+  },
+  {
+    "label": "Tabacalera",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81526"
+  },
+  {
+    "label": "Transito",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81527"
+  },
+  {
+    "label": "Valle Gómez",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81529"
+  },
+  {
+    "label": "Valle de Bravo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81512"
+  },
+  {
+    "label": "Vista Alegre",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81530"
+  },
+  {
+    "label": "locales Cuauhtémoc",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "81503"
+  },
+  {
+    "label": "locales Cuauhtémoc",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "cuauhtemoc",
+    "ln": "82168"
+  },
+  {
+    "label": "15 de Agosto",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81531"
+  },
+  {
+    "label": "25 de Julio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81532"
+  },
+  {
+    "label": "7 de Noviembre",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81534"
+  },
+  {
+    "label": "Acueducto de Guadalupe",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81535"
+  },
+  {
+    "label": "Ampliación Casas Alemán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81540"
+  },
+  {
+    "label": "Ampliación Emiliano Zapata",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81544"
+  },
+  {
+    "label": "Ampliación Gabriel Hernández",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81545"
+  },
+  {
+    "label": "Ampliación Guadalupe Proletaria",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81546"
+  },
+  {
+    "label": "Ampliación Progreso Nacional",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81550"
+  },
+  {
+    "label": "Ampliación Providencia",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81551"
+  },
+  {
+    "label": "Ampliación San Juan de Aragón",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81552"
+  },
+  {
+    "label": "Aragón la Villa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81555"
+  },
+  {
+    "label": "Benito Juárez",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81560"
+  },
+  {
+    "label": "Bondojito",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81561"
+  },
+  {
+    "label": "C.T.M. Aragón",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81562"
+  },
+  {
+    "label": "C.T.M. El Risco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81564"
+  },
+  {
+    "label": "Campestre Aragón",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81565"
+  },
+  {
+    "label": "Constitución de La República",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81574"
+  },
+  {
+    "label": "DM Nacional",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81579"
+  },
+  {
+    "label": "Defensores de La República",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81580"
+  },
+  {
+    "label": "Eduardo Molina",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81585"
+  },
+  {
+    "label": "El Arbolillo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81589"
+  },
+  {
+    "label": "El Arbolillo II CROC",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81587"
+  },
+  {
+    "label": "El Arbolillo III CROC",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81588"
+  },
+  {
+    "label": "El Coyol",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81591"
+  },
+  {
+    "label": "El Milagro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81592"
+  },
+  {
+    "label": "Estrella",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81598"
+  },
+  {
+    "label": "Gabriel Hernández",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81610"
+  },
+  {
+    "label": "Granjas Modernas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81616"
+  },
+  {
+    "label": "Guadalupe Insurgentes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81617"
+  },
+  {
+    "label": "Guadalupe Proletaria",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81618"
+  },
+  {
+    "label": "Guadalupe Tepeyac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81619"
+  },
+  {
+    "label": "Industrial",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81629"
+  },
+  {
+    "label": "La Esmeralda",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81643"
+  },
+  {
+    "label": "La Joya",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81644"
+  },
+  {
+    "label": "La Malinche",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81648"
+  },
+  {
+    "label": "La Pastora",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81649"
+  },
+  {
+    "label": "La Patera Vallejo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81650"
+  },
+  {
+    "label": "La Purísima Ticomán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81653"
+  },
+  {
+    "label": "Lindavista Norte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81655"
+  },
+  {
+    "label": "Lindavista Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81656"
+  },
+  {
+    "label": "Lindavista Vallejo I Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81657"
+  },
+  {
+    "label": "Lindavista Vallejo II Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81658"
+  },
+  {
+    "label": "Lindavista Vallejo III Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81659"
+  },
+  {
+    "label": "Magdalena de las Salinas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81663"
+  },
+  {
+    "label": "Martín Carrera",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81665"
+  },
+  {
+    "label": "Mártires de Río Blanco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81670"
+  },
+  {
+    "label": "Nueva Atzacoalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81673"
+  },
+  {
+    "label": "Nueva Industrial Vallejo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81674"
+  },
+  {
+    "label": "Nueva Vallejo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81676"
+  },
+  {
+    "label": "Panamericana",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81679"
+  },
+  {
+    "label": "Providencia",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81685"
+  },
+  {
+    "label": "Residencial Acueducto de Guadalupe",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81686"
+  },
+  {
+    "label": "Residencial Zacatenco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81689"
+  },
+  {
+    "label": "San Bartolo Atepehuacan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81695"
+  },
+  {
+    "label": "San Felipe de Jesús",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81696"
+  },
+  {
+    "label": "San José de La Escalera",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81698"
+  },
+  {
+    "label": "San Juan de Aragón",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81706"
+  },
+  {
+    "label": "San Juan de Aragón I Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81699"
+  },
+  {
+    "label": "San Juan de Aragón II Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81700"
+  },
+  {
+    "label": "San Juan de Aragón IV Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81702"
+  },
+  {
+    "label": "San Juan de Aragón VI Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81704"
+  },
+  {
+    "label": "San Pedro El Chico",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81709"
+  },
+  {
+    "label": "San Pedro Zacatenco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81710"
+  },
+  {
+    "label": "Santa Isabel Tola",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81712"
+  },
+  {
+    "label": "Santa Rosa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81714"
+  },
+  {
+    "label": "Santiago Atepetlac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81715"
+  },
+  {
+    "label": "Santiago Atzacoalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81716"
+  },
+  {
+    "label": "Secciones San Juan De Aragón",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "92004"
+  },
+  {
+    "label": "Solidaridad Nacional",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81718"
+  },
+  {
+    "label": "Tablas de San Agustín",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81720"
+  },
+  {
+    "label": "Tepeyac Insurgentes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81723"
+  },
+  {
+    "label": "Torres Lindavista",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81729"
+  },
+  {
+    "label": "Tres Estrellas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81730"
+  },
+  {
+    "label": "Valle del Tepeyac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81733"
+  },
+  {
+    "label": "Vallejo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81735"
+  },
+  {
+    "label": "Vallejo Poniente",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81734"
+  },
+  {
+    "label": "Vasco de Quiroga",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81736"
+  },
+  {
+    "label": "Villa Gustavo A. Madero",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81737"
+  },
+  {
+    "label": "Villa de Aragón",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81739"
+  },
+  {
+    "label": "Zona Escolar",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "gustavo-a-madero",
+    "ln": "81742"
+  },
+  {
+    "label": "Agrícola Oriental",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81746"
+  },
+  {
+    "label": "Agrícola Pantitlan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81747"
+  },
+  {
+    "label": "Ampliación Gabriel Ramos Millán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81749"
+  },
+  {
+    "label": "Campamento 2 de Octubre",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81751"
+  },
+  {
+    "label": "Carlos Zapata Vela",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81752"
+  },
+  {
+    "label": "El Rodeo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81754"
+  },
+  {
+    "label": "Ex-Ejido de La Magdalena Mixiuhca",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81755"
+  },
+  {
+    "label": "Gabriel Ramos Millán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81761"
+  },
+  {
+    "label": "Gabriel Ramos Millán Sección Tlacotal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81760"
+  },
+  {
+    "label": "Granjas México",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81762"
+  },
+  {
+    "label": "INFONAVIT Iztacalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81764"
+  },
+  {
+    "label": "Juventino Rosas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81767"
+  },
+  {
+    "label": "La Cruz",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81769"
+  },
+  {
+    "label": "Los Picos de Iztacalco Sección 1b",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81772"
+  },
+  {
+    "label": "Militar Marte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81778"
+  },
+  {
+    "label": "Reforma Iztaccihuatl Norte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81782"
+  },
+  {
+    "label": "Reforma Iztaccihuatl Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81783"
+  },
+  {
+    "label": "Residencial Zaragoza",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81784"
+  },
+  {
+    "label": "San Miguel",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81786"
+  },
+  {
+    "label": "San Pedro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81787"
+  },
+  {
+    "label": "Santa Anita",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81788"
+  },
+  {
+    "label": "Santiago Norte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81790"
+  },
+  {
+    "label": "Santiago Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81791"
+  },
+  {
+    "label": "Tlazintla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81796"
+  },
+  {
+    "label": "Viaducto Piedad",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81797"
+  },
+  {
+    "label": "Zapotla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztacalco",
+    "ln": "81798"
+  },
+  {
+    "label": "12 de Diciembre",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81799"
+  },
+  {
+    "label": "Aculco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81802"
+  },
+  {
+    "label": "Ampliación El Santuario",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81808"
+  },
+  {
+    "label": "Ampliación San Miguel",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81814"
+  },
+  {
+    "label": "Ampliación Sinatel",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81815"
+  },
+  {
+    "label": "Apatlaco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81818"
+  },
+  {
+    "label": "Banjidal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81822"
+  },
+  {
+    "label": "Buenavista",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81829"
+  },
+  {
+    "label": "Cabeza de Juárez 4 o Frente 4",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81830"
+  },
+  {
+    "label": "Cananea",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81836"
+  },
+  {
+    "label": "Carlos Hank Gonzalez",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81837"
+  },
+  {
+    "label": "Central de Abasto",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81844"
+  },
+  {
+    "label": "Cerro de La Estrella",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81845"
+  },
+  {
+    "label": "Chinampac de Juárez",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81852"
+  },
+  {
+    "label": "Colonial Iztapalapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81854"
+  },
+  {
+    "label": "Consejo Agrarista Mexicano",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81856"
+  },
+  {
+    "label": "Constitución de 1917",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81857"
+  },
+  {
+    "label": "Dr. Alfonso Ortiz Tirado",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81869"
+  },
+  {
+    "label": "Ejercito de Agua Prieta",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81870"
+  },
+  {
+    "label": "Ejercito de Oriente Zona Peñon",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81871"
+  },
+  {
+    "label": "El Edén",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81873"
+  },
+  {
+    "label": "El Mirador",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81876"
+  },
+  {
+    "label": "El Paraíso",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81879"
+  },
+  {
+    "label": "El Prado",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81880"
+  },
+  {
+    "label": "El Retoño",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81881"
+  },
+  {
+    "label": "El Rosario",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81883"
+  },
+  {
+    "label": "El Santuario",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81884"
+  },
+  {
+    "label": "El Triunfo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81888"
+  },
+  {
+    "label": "El Vergel",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81890"
+  },
+  {
+    "label": "Ermita Iztapalapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81892"
+  },
+  {
+    "label": "Escuadrón 201",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81894"
+  },
+  {
+    "label": "Granjas Estrella",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81908"
+  },
+  {
+    "label": "Granjas de San Antonio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81909"
+  },
+  {
+    "label": "Guadalupe del Moral",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81910"
+  },
+  {
+    "label": "Héroes de Churubusco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81916"
+  },
+  {
+    "label": "Jacarandas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81922"
+  },
+  {
+    "label": "Jardines de Churubusco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81923"
+  },
+  {
+    "label": "Juan Escutia",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81928"
+  },
+  {
+    "label": "La Asunción",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81930"
+  },
+  {
+    "label": "La Era",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81933"
+  },
+  {
+    "label": "Las Américas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81943"
+  },
+  {
+    "label": "Leyes de Reforma 1a Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81947"
+  },
+  {
+    "label": "Leyes de Reforma 2a Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81948"
+  },
+  {
+    "label": "Leyes de Reforma 3a Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81949"
+  },
+  {
+    "label": "Lomas El Manto",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81952"
+  },
+  {
+    "label": "Lomas Estrella",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81954"
+  },
+  {
+    "label": "Lomas de San Lorenzo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81955"
+  },
+  {
+    "label": "Lomas de Zaragoza",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81957"
+  },
+  {
+    "label": "Los Reyes Culhuacán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81963"
+  },
+  {
+    "label": "Los Ángeles",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81965"
+  },
+  {
+    "label": "Mexicaltzingo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81970"
+  },
+  {
+    "label": "Miguel de La Madrid Hurtado",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81971"
+  },
+  {
+    "label": "Nueva Rosita",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81984"
+  },
+  {
+    "label": "Paraje San Juan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81990"
+  },
+  {
+    "label": "Paraje Zacatepec",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81991"
+  },
+  {
+    "label": "Paseos de Churubusco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "81994"
+  },
+  {
+    "label": "Presidentes de México",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82007"
+  },
+  {
+    "label": "Progresista",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82009"
+  },
+  {
+    "label": "Pueblo Santa Maria Aztahuacan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "88568"
+  },
+  {
+    "label": "Real del Moral",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82015"
+  },
+  {
+    "label": "Renovación",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82019"
+  },
+  {
+    "label": "San Andrés Tetepilco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82028"
+  },
+  {
+    "label": "San Antonio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82031"
+  },
+  {
+    "label": "San Ignacio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82033"
+  },
+  {
+    "label": "San José Buenavista",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82035"
+  },
+  {
+    "label": "San Juan Estrella",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82037"
+  },
+  {
+    "label": "San Juan Xalpa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82040"
+  },
+  {
+    "label": "San Lorenzo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82045"
+  },
+  {
+    "label": "San Lorenzo Tezonco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82043"
+  },
+  {
+    "label": "San Lucas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82046"
+  },
+  {
+    "label": "San Nicolás Tolentino",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82051"
+  },
+  {
+    "label": "San Pablo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82052"
+  },
+  {
+    "label": "San Pedro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82053"
+  },
+  {
+    "label": "San Sebastián Tecoloxtitla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82054"
+  },
+  {
+    "label": "San Simón Culhuacán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82055"
+  },
+  {
+    "label": "Santa Bárbara",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82056"
+  },
+  {
+    "label": "Santa Cruz Meyehualco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82057"
+  },
+  {
+    "label": "Santa Isabel Industrial",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82058"
+  },
+  {
+    "label": "Santa Martha Acatitla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82063"
+  },
+  {
+    "label": "Santa Martha Acatitla Norte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82061"
+  },
+  {
+    "label": "Santa María Aztahuacán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82059"
+  },
+  {
+    "label": "Santiago Acahualtepec",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82069"
+  },
+  {
+    "label": "Sideral",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82071"
+  },
+  {
+    "label": "Sinatel",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82073"
+  },
+  {
+    "label": "Tepalcates",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82078"
+  },
+  {
+    "label": "Unidad Modelo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82082"
+  },
+  {
+    "label": "Unidad Vicente Guerrero",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82083"
+  },
+  {
+    "label": "Valle de San Lorenzo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82085"
+  },
+  {
+    "label": "Valle del Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82086"
+  },
+  {
+    "label": "Xalpa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82093"
+  },
+  {
+    "label": "Zacahuitzco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82095"
+  },
+  {
+    "label": "Álvaro Obregón",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "iztapalapa",
+    "ln": "82096"
+  },
+  {
+    "label": "Barranca Seca",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80539"
+  },
+  {
+    "label": "Barrio San Francisco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80540"
+  },
+  {
+    "label": "Batan Viejo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80542"
+  },
+  {
+    "label": "Cuauhtémoc",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80544"
+  },
+  {
+    "label": "El Ermitaño",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80545"
+  },
+  {
+    "label": "El Oasis de San Bernabé",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80546"
+  },
+  {
+    "label": "El Toro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80549"
+  },
+  {
+    "label": "Huayatla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80550"
+  },
+  {
+    "label": "Héroes de Padierna",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80551"
+  },
+  {
+    "label": "La Cruz",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80554"
+  },
+  {
+    "label": "La Magdalena",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80556"
+  },
+  {
+    "label": "Las Cruces",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80560"
+  },
+  {
+    "label": "Las Huertas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80561"
+  },
+  {
+    "label": "Lomas Quebradas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80562"
+  },
+  {
+    "label": "Los Padres",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80564"
+  },
+  {
+    "label": "Palmas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80565"
+  },
+  {
+    "label": "Pedregal 2",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80566"
+  },
+  {
+    "label": "Pueblo Nuevo Alto",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80569"
+  },
+  {
+    "label": "Pueblo Nuevo Bajo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80570"
+  },
+  {
+    "label": "San Bernabé Ocotepec",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80575"
+  },
+  {
+    "label": "San Francisco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80576"
+  },
+  {
+    "label": "San Jerónimo Aculco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80577"
+  },
+  {
+    "label": "San Jerónimo Lídice",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80578"
+  },
+  {
+    "label": "San Nicolás Totolapan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80579"
+  },
+  {
+    "label": "Santa Teresa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "la-magdalena-contreras",
+    "ln": "80580"
+  },
+  {
+    "label": "10 de Abril",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80584"
+  },
+  {
+    "label": "16 de Septiembre",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80585"
+  },
+  {
+    "label": "5 de Mayo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80586"
+  },
+  {
+    "label": "Agricultura",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80587"
+  },
+  {
+    "label": "Ahuehuetes Anahuac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80588"
+  },
+  {
+    "label": "Ampliación Granada",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80590"
+  },
+  {
+    "label": "Ampliación Popo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80591"
+  },
+  {
+    "label": "Anahuac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80594"
+  },
+  {
+    "label": "Anzures",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80595"
+  },
+  {
+    "label": "Anáhuac I Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "92087"
+  },
+  {
+    "label": "Anáhuac II Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "87784"
+  },
+  {
+    "label": "Argentina Antigua",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80596"
+  },
+  {
+    "label": "Argentina Poniente",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80597"
+  },
+  {
+    "label": "Bosque de Chapultepec I Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80598"
+  },
+  {
+    "label": "Bosque de Chapultepec III Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "86303"
+  },
+  {
+    "label": "Bosque de las Lomas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80599"
+  },
+  {
+    "label": "Chapultepec Morales",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "92109"
+  },
+  {
+    "label": "Cuauhtémoc Pensil",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80600"
+  },
+  {
+    "label": "Daniel Garza",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80601"
+  },
+  {
+    "label": "Escandón",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "93654"
+  },
+  {
+    "label": "Escandón I Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80604"
+  },
+  {
+    "label": "Escandón II Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "89190"
+  },
+  {
+    "label": "Francisco I Madero",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80605"
+  },
+  {
+    "label": "Granada",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80606"
+  },
+  {
+    "label": "Huíchapan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80608"
+  },
+  {
+    "label": "Irrigación",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80610"
+  },
+  {
+    "label": "Legaria",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80613"
+  },
+  {
+    "label": "Lomas Altas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80614"
+  },
+  {
+    "label": "Lomas Hermosa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80615"
+  },
+  {
+    "label": "Lomas de Bezares",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80616"
+  },
+  {
+    "label": "Lomas de Chapultepec",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "94862"
+  },
+  {
+    "label": "Lomas de Chapultepec I Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80617"
+  },
+  {
+    "label": "Lomas de Chapultepec II Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "94534"
+  },
+  {
+    "label": "Lomas de Chapultepec III Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "94533"
+  },
+  {
+    "label": "Lomas de Chapultepec IV Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "94535"
+  },
+  {
+    "label": "Lomas de Chapultepec V Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "94536"
+  },
+  {
+    "label": "Lomas de Chapultepec VIII Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "94562"
+  },
+  {
+    "label": "Lomas de Reforma",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80618"
+  },
+  {
+    "label": "Lomas de Sotelo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80619"
+  },
+  {
+    "label": "Lomas de Virreyes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "85432"
+  },
+  {
+    "label": "Los Manzanos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80620"
+  },
+  {
+    "label": "Manuel Avila Camacho",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80622"
+  },
+  {
+    "label": "Mariano Escobedo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80623"
+  },
+  {
+    "label": "Modelo Pensil",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80624"
+  },
+  {
+    "label": "Molino del Rey",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80625"
+  },
+  {
+    "label": "México Tacuba",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80627"
+  },
+  {
+    "label": "Nextitla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80628"
+  },
+  {
+    "label": "Observatorio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80629"
+  },
+  {
+    "label": "Pensil Norte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80630"
+  },
+  {
+    "label": "Pensil Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80631"
+  },
+  {
+    "label": "Peralitos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80632"
+  },
+  {
+    "label": "Periodista",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80633"
+  },
+  {
+    "label": "Polanco (1,827)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "92003"
+  },
+  {
+    "label": "Polanco I Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80635"
+  },
+  {
+    "label": "Polanco II Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "89730"
+  },
+  {
+    "label": "Polanco III Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "89731"
+  },
+  {
+    "label": "Polanco IV Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "89732"
+  },
+  {
+    "label": "Polanco V Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "89733"
+  },
+  {
+    "label": "Popo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80636"
+  },
+  {
+    "label": "Popotla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80637"
+  },
+  {
+    "label": "Real de las Lomas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80638"
+  },
+  {
+    "label": "Reforma Pensil",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80639"
+  },
+  {
+    "label": "Reforma Social",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80640"
+  },
+  {
+    "label": "San Diego Ocoyoacac",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80642"
+  },
+  {
+    "label": "San Joaquín",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80643"
+  },
+  {
+    "label": "San Lorenzo Tlaltenango",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80645"
+  },
+  {
+    "label": "San Miguel Chapultepec",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "93653"
+  },
+  {
+    "label": "San Miguel Chapultepec I Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80646"
+  },
+  {
+    "label": "San Miguel Chapultepec II Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "92335"
+  },
+  {
+    "label": "Tacuba",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80648"
+  },
+  {
+    "label": "Tacubaya",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80649"
+  },
+  {
+    "label": "Tlaxpana",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80650"
+  },
+  {
+    "label": "Torre Blanca",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80651"
+  },
+  {
+    "label": "Veronica Anzures",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "miguel-hidalgo",
+    "ln": "80655"
+  },
+  {
+    "label": "Centro (San Pablo Oztotepec)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "milpa-alta",
+    "ln": "80656"
+  },
+  {
+    "label": "Chalmita (San Pablo Oztotepec)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "milpa-alta",
+    "ln": "80657"
+  },
+  {
+    "label": "Nochtla (San Pedro Atocpan)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "milpa-alta",
+    "ln": "80666"
+  },
+  {
+    "label": "San Bartolomé Xicomulco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "milpa-alta",
+    "ln": "80671"
+  },
+  {
+    "label": "San José (Santa Ana Tlacotenco)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "milpa-alta",
+    "ln": "80674"
+  },
+  {
+    "label": "San Juan (San Pablo Oztotepec)",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "milpa-alta",
+    "ln": "80675"
+  },
+  {
+    "label": "Ampliación La Conchita",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80693"
+  },
+  {
+    "label": "Ampliación Selene",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80696"
+  },
+  {
+    "label": "Ampliación Zapotitla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80697"
+  },
+  {
+    "label": "Del Mar",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80701"
+  },
+  {
+    "label": "Jaime Torres Bodet",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80710"
+  },
+  {
+    "label": "La Asunción",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80712"
+  },
+  {
+    "label": "La Conchita Zapotitlán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80714"
+  },
+  {
+    "label": "La Draga",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80715"
+  },
+  {
+    "label": "La Habana",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80718"
+  },
+  {
+    "label": "Las Arboledas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80726"
+  },
+  {
+    "label": "Los Olivos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80727"
+  },
+  {
+    "label": "Los Reyes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80729"
+  },
+  {
+    "label": "Miguel Hidalgo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80735"
+  },
+  {
+    "label": "San Francisco Tlaltenco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80745"
+  },
+  {
+    "label": "San Mateo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80749"
+  },
+  {
+    "label": "San Miguel",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80751"
+  },
+  {
+    "label": "Santa Ana",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80758"
+  },
+  {
+    "label": "Santa Ana Norte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80755"
+  },
+  {
+    "label": "Santa Ana Poniente",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80756"
+  },
+  {
+    "label": "Santa Cecilia",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80759"
+  },
+  {
+    "label": "Selene",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80765"
+  },
+  {
+    "label": "Tláhuac 2",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80768"
+  },
+  {
+    "label": "Villa Centro Americana",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80769"
+  },
+  {
+    "label": "Zacatenco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80772"
+  },
+  {
+    "label": "Zapotitlán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlahuac",
+    "ln": "80774"
+  },
+  {
+    "label": "Ampliación Fuentes del Pedregal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80777"
+  },
+  {
+    "label": "Ampliación Isidro Fabela",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80778"
+  },
+  {
+    "label": "Arboledas del Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80779"
+  },
+  {
+    "label": "Arenal Tepepan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80780"
+  },
+  {
+    "label": "Barrio El Capulín",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80782"
+  },
+  {
+    "label": "Barrio La Fama",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80784"
+  },
+  {
+    "label": "Barrio de Caramagüey",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80787"
+  },
+  {
+    "label": "Barrio del Niño Jesús",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80788"
+  },
+  {
+    "label": "Bosques del Pedregal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80792"
+  },
+  {
+    "label": "Cantera Puente de Piedra",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80793"
+  },
+  {
+    "label": "Chichicaspatl",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80795"
+  },
+  {
+    "label": "Chimalcoyoc",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "94112"
+  },
+  {
+    "label": "Chimalcoyotl",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80796"
+  },
+  {
+    "label": "Chimilli",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80798"
+  },
+  {
+    "label": "Club de Golf México",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80799"
+  },
+  {
+    "label": "Colinas del Ajusco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80800"
+  },
+  {
+    "label": "Colinas del Bosque",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80801"
+  },
+  {
+    "label": "Comuneros de Santa Úrsula",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80802"
+  },
+  {
+    "label": "Condominios del Bosque",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "87478"
+  },
+  {
+    "label": "Cuchilla de Padierna",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80804"
+  },
+  {
+    "label": "Ejidos de San Pedro Mártir",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80810"
+  },
+  {
+    "label": "Ex Hacienda Coapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80812"
+  },
+  {
+    "label": "Ex Hacienda San Juan de Dios",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80813"
+  },
+  {
+    "label": "Fuentes de Tepepan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80817"
+  },
+  {
+    "label": "Fuentes del Pedregal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80818"
+  },
+  {
+    "label": "Gabriel Ramos Millán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80820"
+  },
+  {
+    "label": "Granjas Coapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80821"
+  },
+  {
+    "label": "Guadalupe",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80822"
+  },
+  {
+    "label": "Hacienda San Juan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80823"
+  },
+  {
+    "label": "Héroes de 1910",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80826"
+  },
+  {
+    "label": "Héroes de Padierna",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80827"
+  },
+  {
+    "label": "ISSFAM",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80828"
+  },
+  {
+    "label": "Isidro Fabela",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80829"
+  },
+  {
+    "label": "Jardines del Ajusco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80831"
+  },
+  {
+    "label": "Jardines en la Montaña",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80832"
+  },
+  {
+    "label": "La Joya",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80834"
+  },
+  {
+    "label": "La Magdalena Petlacalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80835"
+  },
+  {
+    "label": "Lomas Hidalgo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80838"
+  },
+  {
+    "label": "Lomas de Padierna",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80841"
+  },
+  {
+    "label": "Lomas del Pedregal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80843"
+  },
+  {
+    "label": "Lomas del Pedregal Framboyanes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80842"
+  },
+  {
+    "label": "Los Volcanes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80845"
+  },
+  {
+    "label": "Magisterial Coapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80848"
+  },
+  {
+    "label": "María Esther Zuno de Echeverría",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80850"
+  },
+  {
+    "label": "Miguel Hidalgo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80852"
+  },
+  {
+    "label": "Miguel Hidalgo 1ra Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "87785"
+  },
+  {
+    "label": "Miguel Hidalgo 2A Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "86220"
+  },
+  {
+    "label": "Miguel Hidalgo 3A Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "86221"
+  },
+  {
+    "label": "Miguel Hidalgo 4A Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "86222"
+  },
+  {
+    "label": "Mirador del Valle",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80855"
+  },
+  {
+    "label": "Narciso Mendoza",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80857"
+  },
+  {
+    "label": "Nueva Oriental Coapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80858"
+  },
+  {
+    "label": "Nuevo Renacimiento de Axalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80859"
+  },
+  {
+    "label": "Parque del Pedregal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80861"
+  },
+  {
+    "label": "Parres El Guarda",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80862"
+  },
+  {
+    "label": "Pedregal de San Nicolás 1A Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80865"
+  },
+  {
+    "label": "Pedregal de San Nicolás 4A Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80868"
+  },
+  {
+    "label": "Pedregal de Santa Úrsula Xitla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80870"
+  },
+  {
+    "label": "Periférico",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80873"
+  },
+  {
+    "label": "Peña Pobre",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80874"
+  },
+  {
+    "label": "Popular Santa Teresa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80876"
+  },
+  {
+    "label": "Prado Coapa 1A Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80877"
+  },
+  {
+    "label": "Prado Coapa 3A Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80879"
+  },
+  {
+    "label": "Primavera",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "86219"
+  },
+  {
+    "label": "Rancho los Colorines",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80881"
+  },
+  {
+    "label": "Residencial Acoxpa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80882"
+  },
+  {
+    "label": "Residencial Miramontes",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80884"
+  },
+  {
+    "label": "Rinconada Coapa 1A Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80889"
+  },
+  {
+    "label": "Rinconada Coapa 2A Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80890"
+  },
+  {
+    "label": "Rinconada El Mirador",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80891"
+  },
+  {
+    "label": "Rincón del Pedregal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80894"
+  },
+  {
+    "label": "San Andrés Totoltepec",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80896"
+  },
+  {
+    "label": "San Bartolo El Chico",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80897"
+  },
+  {
+    "label": "San Buenaventura",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80898"
+  },
+  {
+    "label": "San Juan Tepeximilpa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80899"
+  },
+  {
+    "label": "San Lorenzo Huipulco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80900"
+  },
+  {
+    "label": "San Miguel Ajusco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80901"
+  },
+  {
+    "label": "San Miguel Topilejo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80902"
+  },
+  {
+    "label": "San Miguel Xicalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80903"
+  },
+  {
+    "label": "San Pedro Mártir",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80906"
+  },
+  {
+    "label": "Santa Úrsula Xitla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80907"
+  },
+  {
+    "label": "Santo Tomas Ajusco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80908"
+  },
+  {
+    "label": "Secciones De Pedregal de San Nicolás",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "92005"
+  },
+  {
+    "label": "Tenorios FOVISSSTE",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80913"
+  },
+  {
+    "label": "Tepeximilpa La Paz",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80916"
+  },
+  {
+    "label": "Tlalcoligia",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80918"
+  },
+  {
+    "label": "Tlalpan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80921"
+  },
+  {
+    "label": "Tlalpan Centro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80920"
+  },
+  {
+    "label": "Tlalpuente",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80922"
+  },
+  {
+    "label": "Toriello Guerra",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80924"
+  },
+  {
+    "label": "Valle Escondido",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80928"
+  },
+  {
+    "label": "Valle de Tepepan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80929"
+  },
+  {
+    "label": "Vergel Coapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80930"
+  },
+  {
+    "label": "Villa Coapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80934"
+  },
+  {
+    "label": "Villa Lázaro Cárdenas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80937"
+  },
+  {
+    "label": "Villa Olímpica",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80938"
+  },
+  {
+    "label": "Villa Tlalpan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80940"
+  },
+  {
+    "label": "Vistas del Pedregal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80944"
+  },
+  {
+    "label": "Zacayucan Peña Pobre",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "tlalpan",
+    "ln": "80946"
+  },
+  {
+    "label": "20 de Noviembre",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80950"
+  },
+  {
+    "label": "4 Árboles",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80952"
+  },
+  {
+    "label": "Ampliación Aviación Civil",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80959"
+  },
+  {
+    "label": "Aquiles Serdán",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80965"
+  },
+  {
+    "label": "Arenal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80967"
+  },
+  {
+    "label": "Arenal Puerto Aéreo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80966"
+  },
+  {
+    "label": "Aviación Civil",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80969"
+  },
+  {
+    "label": "Caracol",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80972"
+  },
+  {
+    "label": "Cuchilla Pantitlan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80973"
+  },
+  {
+    "label": "Del Parque",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80975"
+  },
+  {
+    "label": "Federal",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80979"
+  },
+  {
+    "label": "General Ignacio Zaragoza",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80982"
+  },
+  {
+    "label": "Industrial Puerto Aéreo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80983"
+  },
+  {
+    "label": "Jamaica",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80984"
+  },
+  {
+    "label": "Janitzio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80985"
+  },
+  {
+    "label": "Jardín Balbuena",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80986"
+  },
+  {
+    "label": "Lorenzo Boturini",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80987"
+  },
+  {
+    "label": "Magdalena Mixiuhca",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80988"
+  },
+  {
+    "label": "Merced Balbuena",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80989"
+  },
+  {
+    "label": "Moctezuma 1a Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80992"
+  },
+  {
+    "label": "Moctezuma 2a Sección",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80993"
+  },
+  {
+    "label": "Morelos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80994"
+  },
+  {
+    "label": "Nicolás Bravo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80995"
+  },
+  {
+    "label": "Pensador Mexicano",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80997"
+  },
+  {
+    "label": "Peñón de los Baños",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80998"
+  },
+  {
+    "label": "Popular Rastro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "80999"
+  },
+  {
+    "label": "Romero Rubio",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "81004"
+  },
+  {
+    "label": "Santa Cruz Aviación",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "81005"
+  },
+  {
+    "label": "Sevilla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "81006"
+  },
+  {
+    "label": "Valentín Gómez Farias",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "81010"
+  },
+  {
+    "label": "Valle Gómez",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "81011"
+  },
+  {
+    "label": "Venustiano Carranza",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "81012"
+  },
+  {
+    "label": "Zona Centro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "venustiano-carranza",
+    "ln": "81014"
+  },
+  {
+    "label": "Ampliación Nativitas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81018"
+  },
+  {
+    "label": "Ampliación San Marcos Norte",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81019"
+  },
+  {
+    "label": "Ampliación Tepepan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81020"
+  },
+  {
+    "label": "Barrio 18",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81023"
+  },
+  {
+    "label": "Barrio San Pedro",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81057"
+  },
+  {
+    "label": "Barrio Santa Cecilia",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81059"
+  },
+  {
+    "label": "Barrio Xaltocan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81062"
+  },
+  {
+    "label": "Bosque Residencial del Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81064"
+  },
+  {
+    "label": "Del Carmen",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81069"
+  },
+  {
+    "label": "El Mirador",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81072"
+  },
+  {
+    "label": "Guadalupita",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81074"
+  },
+  {
+    "label": "Huichapan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81075"
+  },
+  {
+    "label": "Jardines del Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81076"
+  },
+  {
+    "label": "La Concha",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81078"
+  },
+  {
+    "label": "La Noria",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81079"
+  },
+  {
+    "label": "Nativitas",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81090"
+  },
+  {
+    "label": "Paseos del Sur",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81091"
+  },
+  {
+    "label": "Potrero de San Bernardino",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81092"
+  },
+  {
+    "label": "Rinconada Coapa",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81096"
+  },
+  {
+    "label": "San Francisco Tlalnepantla",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81103"
+  },
+  {
+    "label": "San Gregorio Atlapulco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81104"
+  },
+  {
+    "label": "San Juan Tepepan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81107"
+  },
+  {
+    "label": "San Lorenzo Atemoaya",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81108"
+  },
+  {
+    "label": "San Lorenzo La Cebada",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81109"
+  },
+  {
+    "label": "San Lucas Xochimanca",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81111"
+  },
+  {
+    "label": "San Luis Tlaxialtemalco",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81112"
+  },
+  {
+    "label": "San Marcos",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81113"
+  },
+  {
+    "label": "Santa Cruz Acalpixca",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "86426"
+  },
+  {
+    "label": "Santa Cruz Xochitepec",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81117"
+  },
+  {
+    "label": "Santa María Tepepan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81121"
+  },
+  {
+    "label": "Santiago Tepalcatlalpan",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81122"
+  },
+  {
+    "label": "Santiaguito",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81123"
+  },
+  {
+    "label": "Tablas de San Lorenzo",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81124"
+  },
+  {
+    "label": "Xochimilco Corporación",
+    "citySlug": "ciudad-de-mexico",
+    "boroughSlug": "xochimilco",
+    "ln": "81129"
+  }
+]
