@@ -21,20 +21,36 @@ settings = get_settings()
 app = FastAPI(
     title="Hauss API",
     description="API interna de Hauss.mx para búsquedas y propiedades",
-    version="0.2.0",
+    version="0.2.1",
 )
 
-# CORS: ajusta allow_origins para tus dominios reales
+# -------------------------------------------------------------------
+# CORS: ajusta allow_origins para tus dominios reales si quieres
+# -------------------------------------------------------------------
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["*"],  # p.ej. ["https://hauss.mx", "https://haussmx-d89fb1f9.base44.app"]
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
 
+# -------------------------------------------------------------------
+# Healthcheck simple
+# -------------------------------------------------------------------
+@app.get("/")
+def root():
+    return {
+        "ok": True,
+        "message": "Hauss API is running",
+        "version": "0.2.1",
+    }
+
+
+# -------------------------------------------------------------------
 # 1) SUGERENCIAS DE UBICACIÓN
+# -------------------------------------------------------------------
 @app.get("/api/suggest/locations")
 def api_suggest_locations(
     q: str = Query(..., min_length=1),
@@ -42,35 +58,40 @@ def api_suggest_locations(
     city: Optional[str] = None,
     limit: int = Query(10, ge=1, le=50),
 ):
+    """
+    Autocomplete de colonias / ubicaciones.
+    Usa el catálogo interno (locations.py).
+    """
     items = suggest_locations(q=q, state=state, city=city, limit=limit)
+    # items normalmente son Pydantic models -> los pasamos a dict
     return {"ok": True, "items": [i.dict() for i in items]}
 
 
-# 2) SEARCH PROPERTIES (MEJORADO)
+# -------------------------------------------------------------------
+# 2) SEARCH PROPERTIES (MEJORADO, PERO SIN LOC NI .get())
+# -------------------------------------------------------------------
 @app.get("/api/search", response_model=SearchResponse)
 def api_search(
-    operation: Optional[str] = Query(
-        None,
-        regex="^(buy|rent)$",
+    operation: str = Query(
+        ...,
+        pattern="^(buy|rent)$",
         description="buy | rent (se mapea a sale/rent en EasyBroker)",
     ),
-
-    # De momento solo para tu UX, no se mandan a EasyBroker
+    # De momento solo para tu UX / futuro, no se mandan todavía a EasyBroker
     state: Optional[str] = None,
     city: Optional[str] = None,
     neighborhood: Optional[str] = None,
     ln: Optional[str] = None,
-
+    # Filtros de tipo de propiedad / estatus
     property_types: Optional[List[str]] = Query(
         None,
         description="Ej: Casa, Departamento, Local comercial",
     ),
-
     statuses: Optional[List[str]] = Query(
         None,
         description="Ej: published, not_published, archived",
     ),
-
+    # Filtros por fecha de actualización
     updated_after: Optional[datetime] = Query(
         None,
         description="ISO8601, p.ej. 2024-01-01T00:00:00",
@@ -79,22 +100,28 @@ def api_search(
         None,
         description="ISO8601, p.ej. 2024-12-31T23:59:59",
     ),
-
+    # Filtros numéricos
     min_price: Optional[int] = Query(None, ge=0),
     max_price: Optional[int] = Query(None, ge=0),
-
     min_bedrooms: Optional[int] = Query(None, ge=0),
     min_bathrooms: Optional[int] = Query(None, ge=0),
     min_parking_spaces: Optional[int] = Query(None, ge=0),
-
     min_construction_size: Optional[float] = Query(None, ge=0),
     max_construction_size: Optional[float] = Query(None, ge=0),
     min_lot_size: Optional[float] = Query(None, ge=0),
     max_lot_size: Optional[float] = Query(None, ge=0),
-
+    # Paginación
     page: int = Query(1, ge=1),
     limit: int = Query(10, ge=1, le=50),
 ):
+    """
+    Endpoint principal de búsqueda contra EasyBroker.
+    De momento:
+      - NO usa aún state/city/neighborhood/ln a nivel EasyBroker (solo a nivel UX).
+      - Levanta todos los filtros compatibles con tu cliente search_properties().
+    """
+
+    # Normalizamos datetimes a str ISO para enviarlos al cliente de EasyBroker
     updated_after_str = updated_after.isoformat() if updated_after else None
     updated_before_str = updated_before.isoformat() if updated_before else None
 
@@ -118,7 +145,11 @@ def api_search(
             limit=limit,
         )
     except Exception as e:
-        raise HTTPException(status_code=502, detail=f"Error consultando EasyBroker: {e}")
+        # Si EasyBroker truena, devolvemos 502 en lugar de 500
+        raise HTTPException(
+            status_code=502,
+            detail=f"Error consultando EasyBroker: {e}",
+        )
 
     pagination = eb_data.get("pagination", {}) or {}
     content = eb_data.get("content", []) or []
@@ -128,25 +159,23 @@ def api_search(
         loc = p.get("location", {}) or {}
         title_image = p.get("title_image", {}) or {}
 
+        # Mapear cada propiedad de EasyBroker → SearchItem
         item = SearchItem(
             id=f"eb_{p.get('public_id')}",
             source="easybroker",
             easybroker_id=p.get("public_id"),
             url=p.get("public_url"),
-
             operation=p.get("operation_type") or "",
             title=p.get("title") or "",
             price=p.get("display_price"),
             currency="MXN",
-
             state=loc.get("state"),
             state_slug=None,
             city=loc.get("city"),
             city_slug=None,
             neighborhood=loc.get("neighborhood"),
             neighborhood_slug=None,
-            ln=None,
-
+            ln=None,  # El ln es propio de Hauss; aquí aún no lo resolvemos
             bedrooms=p.get("bedrooms"),
             bathrooms=p.get("bathrooms"),
             parking_spaces=p.get("parking_spaces"),
@@ -166,26 +195,44 @@ def api_search(
     return SearchResponse(ok=True, meta=meta, items=items)
 
 
+# -------------------------------------------------------------------
 # 3) PROPERTY DETAIL
+# -------------------------------------------------------------------
 @app.get("/api/properties/{property_id}", response_model=PropertyDetail)
 def api_property_detail(property_id: str):
+    """
+    Detalle de una propiedad individual (EasyBroker).
+    property_id normalmente es el public_id de EasyBroker.
+    """
     try:
         data = get_property_detail(property_id)
     except Exception as e:
-        raise HTTPException(status_code=502, detail=f"Error consultando EasyBroker: {e}")
+        raise HTTPException(
+            status_code=502,
+            detail=f"Error consultando EasyBroker: {e}",
+        )
 
     return PropertyDetail(ok=True, property=data)
 
 
+# -------------------------------------------------------------------
 # 4) RESOLVE URL HAUSS
+# -------------------------------------------------------------------
 @app.get("/api/resolve", response_model=ResolveResponse)
 def api_resolve(
     ln: str = Query(...),
     state_slug: str = Query(...),
     city_slug: str = Query(...),
     borough_slug: Optional[str] = Query(None),
-    operation: str = Query(..., regex="^(buy|rent)$"),
+    operation: str = Query(..., pattern="^(buy|rent)$"),
 ):
+    """
+    Resolver a una URL de hauss.mx a partir de:
+    - ln (código interno de ubicación)
+    - state_slug, city_slug, borough_slug
+    - operación (buy|rent)
+    """
+
     if operation == "buy":
         base = "https://www.hauss.mx/properties"
     else:
@@ -194,9 +241,9 @@ def api_resolve(
     if borough_slug:
         url = f"{base}/mexico/{city_slug}/{borough_slug}?ln={ln}&sort_by=published_at-desc"
     else:
+        # fallback por si algún caso solo tiene state_slug + city_slug
         url = f"{base}/mexico/{state_slug}/{city_slug}?ln={ln}&sort_by=published_at-desc"
 
     return ResolveResponse(ok=True, url=url)
-
 
 
